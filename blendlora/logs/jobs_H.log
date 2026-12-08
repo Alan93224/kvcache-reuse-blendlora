@@ -1,0 +1,5 @@
+02:20:41 start C_base_hotpotqa500
+02:20:41 start L_qlora_hotpotqa500
+02:45:02 end L_qlora_hotpotqa500 rc=0
+03:24:25 end C_base_hotpotqa500 rc=0
+ALL_DONE

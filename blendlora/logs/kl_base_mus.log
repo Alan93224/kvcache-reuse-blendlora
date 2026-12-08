@@ -1,0 +1,15 @@
+== musique Llama-3.2-1B-Instruct n=60
+  blend:0.15     KL 0.456  top1-agree 0.43
+  kvs:1:0.4      KL 0.984  top1-agree 0.18
+  kvs:0.9:0.6    KL 1.091  top1-agree 0.32
+  kvs:1:0.6      KL 1.121  top1-agree 0.30
+  kvs:1:0.25     KL 1.154  top1-agree 0.18
+  kvs:1.1:0.4    KL 1.160  top1-agree 0.12
+  concat         KL 1.168  top1-agree 0.23
+  kvs:1:0.8      KL 1.171  top1-agree 0.27
+  kvs:1.1:0.6    KL 1.223  top1-agree 0.23
+  kvs:0.9:1      KL 1.223  top1-agree 0.22
+  kvs:1.1:1      KL 1.386  top1-agree 0.18
+  kvs:1.25:0.6   KL 1.592  top1-agree 0.10
+  carve          KL 1.717  top1-agree 0.22
+  kvs:1.25:1     KL 2.871  top1-agree 0.15

@@ -1,0 +1,21 @@
+== musique Llama-3.2-1B-Instruct n=40 tokens median=2286
+  full         TTFT median    88.5 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    18.3 ms  frac 0.009  speedup vs full  4.85x
+  blend:0.05   TTFT median    26.9 ms  frac 0.176  speedup vs full  3.29x
+  blend:0.15   TTFT median    33.9 ms  frac 0.263  speedup vs full  2.61x
+  qpic0:0.05   TTFT median    39.9 ms  frac 0.067  speedup vs full  2.22x
+  qpic0:0.15   TTFT median    47.2 ms  frac 0.166  speedup vs full  1.88x
+== cb_musique Llama-3.2-1B-Instruct n=40 tokens median=5754
+  full         TTFT median   251.6 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    25.2 ms  frac 0.003  speedup vs full  9.99x
+  blend:0.05   TTFT median    60.6 ms  frac 0.171  speedup vs full  4.16x
+  blend:0.15   TTFT median    92.1 ms  frac 0.259  speedup vs full  2.73x
+  qpic0:0.05   TTFT median    65.1 ms  frac 0.056  speedup vs full  3.86x
+  qpic0:0.15   TTFT median    98.7 ms  frac 0.156  speedup vs full  2.55x
+== samsum Llama-3.2-1B-Instruct n=40 tokens median=9870
+  full         TTFT median   517.3 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    43.6 ms  frac 0.028  speedup vs full 11.87x
+  blend:0.05   TTFT median   139.8 ms  frac 0.192  speedup vs full  3.70x
+  blend:0.15   TTFT median   218.8 ms  frac 0.277  speedup vs full  2.36x
+  qpic0:0.05   TTFT median   184.7 ms  frac 0.104  speedup vs full  2.80x
+  qpic0:0.15   TTFT median   267.0 ms  frac 0.201  speedup vs full  1.94x

@@ -1,0 +1,21 @@
+{
+ "dataset": "wikimqa",
+ "methods": "full,blend:0.18",
+ "limit": 0,
+ "out": "results/X_wikimqa",
+ "n": 200,
+ "seconds": 1067.6712205410004,
+ "metric": "F1(CacheBlend)",
+ "results": {
+  "full": {
+   "score": 0.2644495183864059,
+   "ttft": 1.679240796500817,
+   "frac": 1.0
+  },
+  "blend:0.18": {
+   "score": 0.24117146966411912,
+   "ttft": 0.484993013702333,
+   "frac": 0.2312965924049088
+  }
+ }
+}

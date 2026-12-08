@@ -1,0 +1,5 @@
+[1/500] 13s full: acc=0.000 f1=0.000 rl=0.000 ttft=1047ms | concat: acc=0.000 f1=0.000 rl=0.000 ttft=283ms | blend:0.15: acc=0.000 f1=0.000 rl=0.000 ttft=130ms
+[26/500] 312s full: acc=0.269 f1=0.052 rl=0.000 ttft=272ms | concat: acc=0.231 f1=0.059 rl=0.000 ttft=68ms | blend:0.15: acc=0.269 f1=0.066 rl=0.000 ttft=110ms
+[51/500] 604s full: acc=0.353 f1=0.064 rl=0.000 ttft=258ms | concat: acc=0.333 f1=0.078 rl=0.000 ttft=62ms | blend:0.15: acc=0.373 f1=0.082 rl=0.000 ttft=114ms
+[76/500] 862s full: acc=0.316 f1=0.078 rl=0.000 ttft=252ms | concat: acc=0.316 f1=0.077 rl=0.000 ttft=58ms | blend:0.15: acc=0.382 f1=0.091 rl=0.000 ttft=110ms
+[101/500] 1114s full: acc=0.337 f1=0.078 rl=0.000 ttft=242ms | concat: acc=0.327 f1=0.085 rl=0.000 ttft=56ms | blend:0.15: acc=0.406 f1=0.091 rl=0.000 ttft=106ms

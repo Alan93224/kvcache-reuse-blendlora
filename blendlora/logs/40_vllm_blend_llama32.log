@@ -1,0 +1,17 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING 12-05 16:04:19 config.py:1015] Casting torch.bfloat16 to torch.float16.
+Traceback (most recent call last):
+  File "/root/blendlora/stageB/test_vllm_blend_load.py", line 6, in <module>
+    llm = LLM(model=path, dtype="half", gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.2")), enforce_eager=True)
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/entrypoints/llm.py", line 118, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 257, in from_engine_args
+    engine_config = engine_args.create_engine_config()
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/arg_utils.py", line 467, in create_engine_config
+    model_config = ModelConfig(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/config.py", line 112, in __init__
+    self.max_model_len = _get_and_verify_max_len(self.hf_text_config,
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/config.py", line 1066, in _get_and_verify_max_len
+    if rope_scaling["type"] == "yarn":
+KeyError: 'type'
+FAILED: KeyError 'type'

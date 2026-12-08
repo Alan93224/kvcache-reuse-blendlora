@@ -1,0 +1,36 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "hotpotqa",
+ "methods": "full,concat,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 500,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/C_base_hotpotqa500",
+ "n": 500,
+ "seconds": 3811.75013256073,
+ "results": {
+  "full": {
+   "acc": 0.502,
+   "f1": 0.11687204417680977,
+   "rougeL": 0.0,
+   "ttft": 0.06429349974170327,
+   "frac": 1.0
+  },
+  "concat": {
+   "acc": 0.376,
+   "f1": 0.12563865811462424,
+   "rougeL": 0.0,
+   "ttft": 0.019866568606346845,
+   "frac": 0.018847361277127543
+  },
+  "blend:0.15": {
+   "acc": 0.392,
+   "f1": 0.11605383556506568,
+   "rougeL": 0.0,
+   "ttft": 0.027264905367046594,
+   "frac": 0.2699649846755386
+  }
+ }
+}

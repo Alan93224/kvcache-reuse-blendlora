@@ -1,0 +1,11 @@
+18:43:14 start C_base_cb_musique
+18:43:14 start C_base_cb_wikimqa
+19:42:56 end C_base_cb_musique rc=0
+19:42:56 start C_base_samsum
+20:03:44 end C_base_cb_wikimqa rc=0
+20:03:44 start C_base_musique500
+23:07:20 end C_base_samsum rc=0
+23:07:20 start C_base_nobos_cb_musique
+23:07:32 end C_base_musique500 rc=0
+23:33:59 end C_base_nobos_cb_musique rc=0
+ALL_DONE

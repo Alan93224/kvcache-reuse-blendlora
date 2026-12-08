@@ -1,0 +1,21 @@
+[1/500] 4s concat: acc=1.000 f1=1.000 rl=0.000 ttft=144ms
+[26/500] 69s concat: acc=0.846 f1=0.846 rl=0.000 ttft=64ms
+[51/500] 133s concat: acc=0.843 f1=0.843 rl=0.000 ttft=65ms
+[76/500] 196s concat: acc=0.816 f1=0.816 rl=0.000 ttft=64ms
+[101/500] 259s concat: acc=0.812 f1=0.817 rl=0.000 ttft=66ms
+[126/500] 322s concat: acc=0.825 f1=0.829 rl=0.000 ttft=64ms
+[151/500] 385s concat: acc=0.808 f1=0.811 rl=0.000 ttft=63ms
+[176/500] 448s concat: acc=0.812 f1=0.815 rl=0.000 ttft=63ms
+[201/500] 511s concat: acc=0.826 f1=0.828 rl=0.000 ttft=62ms
+[226/500] 574s concat: acc=0.836 f1=0.838 rl=0.000 ttft=61ms
+[251/500] 638s concat: acc=0.833 f1=0.835 rl=0.000 ttft=60ms
+[276/500] 701s concat: acc=0.841 f1=0.842 rl=0.000 ttft=58ms
+[301/500] 765s concat: acc=0.841 f1=0.842 rl=0.000 ttft=57ms
+[326/500] 829s concat: acc=0.840 f1=0.842 rl=0.000 ttft=56ms
+[351/500] 892s concat: acc=0.846 f1=0.848 rl=0.000 ttft=56ms
+[376/500] 954s concat: acc=0.843 f1=0.844 rl=0.000 ttft=55ms
+[401/500] 1016s concat: acc=0.850 f1=0.852 rl=0.000 ttft=55ms
+[426/500] 1078s concat: acc=0.845 f1=0.846 rl=0.000 ttft=54ms
+[451/500] 1140s concat: acc=0.847 f1=0.848 rl=0.000 ttft=53ms
+[476/500] 1202s concat: acc=0.845 f1=0.846 rl=0.000 ttft=53ms
+SUMMARY {"model_path": "/tmp/abl/ce", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_ce_mhrag", "n": 500, "seconds": 1262.1733937263489, "results": {"concat": {"acc": 0.85, "f1": 0.8507142857142856, "rougeL": 0.0, "ttft": 0.0527236160337925, "frac": 0.027876186921410275}}}

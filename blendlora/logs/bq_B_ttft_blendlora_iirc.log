@@ -1,0 +1,5 @@
+== iirc Llama1B-blendlora-iirc n=37 tokens median=758
+  full         TTFT median    32.6 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    17.9 ms  frac 0.027  speedup vs full  1.82x
+  blend:0.05   TTFT median    18.8 ms  frac 0.190  speedup vs full  1.73x
+  blend:0.15   TTFT median    19.4 ms  frac 0.276  speedup vs full  1.68x

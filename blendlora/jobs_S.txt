@@ -1,0 +1,2 @@
+S_base_musique500 --model_path models/Llama-3.2-1B-Instruct --chunk_bos 1 --dataset musique --sample 500 --methods kvsl:0.8_1.25_1.1_0.9_1.1_1.0_1.25_1.25_0.8_1.1_1.25_1.0_0.8_1.1_0.8_0.8:1.2_1.2_1.2_1.2_0.85_0.5_0.3_0.3_0.3_1.2_0.3_0.3_0.3_1.2_0.5_0.5,kvs:1:0.4
+S_base_cb_wikimqa --model_path models/Llama-3.2-1B-Instruct --chunk_bos 1 --dataset cb_wikimqa --methods kvsl:0.8_1.25_0.9_0.8_0.9_0.8_1.1_1.25_0.8_0.8_1.1_0.8_0.8_0.8_0.9_0.8:1.2_1.0_0.5_0.3_1.2_0.3_1.2_0.3_0.3_1.0_0.85_1.0_0.85_1.2_0.85_0.3,kvs:0.9:0.6

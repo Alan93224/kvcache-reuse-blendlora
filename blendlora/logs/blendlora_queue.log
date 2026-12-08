@@ -1,0 +1,11 @@
+12-08 15:37:54 START T_blendlora_iirc
+12-08 15:52:18 END   T_blendlora_iirc rc=0
+dev KL before 0.1891
+  dev KL 0.0807
+  dev KL 0.0664
+  dev KL 0.0642
+dev KL after 0.0642
+12-08 15:52:18 START I_blendlora_iirc
+12-08 16:33:05 END   I_blendlora_iirc rc=0
+SUMMARY {"model_path": "models/Llama1B-blendlora-iirc", "dataset": "iirc", "methods": "blend:0.15,concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora_iirc", "n": 500, "seconds": 2440.8318421840668, "results": {"blend:0.15": {"acc": 0.412, "f1": 0.09918300860141421, "rougeL": 0.0, "ttft": 0.019944174073636533, "frac": 0.27656832442978757}, "concat": {"acc": 0.376, "f1": 0.09981248742431754, "rougeL": 0.0, "ttft": 0.01848381830379367, "frac": 0.028116420417868868}}}
+12-08 16:33:05 ===== BLENDLORA_DONE

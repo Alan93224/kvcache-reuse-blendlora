@@ -1,0 +1,41 @@
+SEED 2 LOSS kl TARGETS q
+trainable params 1048576 = 0.085% of 1.24B
+train 3000 dev 40 from data/iirc/iirc_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.046875
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.3505
+[100/3000] 33s train KL 0.3459 lr 1.30e-04 skipped 0
+[200/3000] 72s train KL 0.2336 lr 1.98e-04 skipped 0
+[300/3000] 106s train KL 0.1823 lr 1.95e-04 skipped 0
+[400/3000] 142s train KL 0.1680 lr 1.91e-04 skipped 0
+[500/3000] 174s train KL 0.1422 lr 1.87e-04 skipped 0
+[600/3000] 207s train KL 0.1312 lr 1.81e-04 skipped 0
+[700/3000] 241s train KL 0.1249 lr 1.75e-04 skipped 0
+[800/3000] 275s train KL 0.1147 lr 1.67e-04 skipped 0
+[900/3000] 308s train KL 0.1146 lr 1.59e-04 skipped 0
+[1000/3000] 341s train KL 0.1175 lr 1.50e-04 skipped 0
+  dev KL 0.119
+[1100/3000] 380s train KL 0.1071 lr 1.41e-04 skipped 0
+[1200/3000] 413s train KL 0.1152 lr 1.31e-04 skipped 0
+[1300/3000] 447s train KL 0.1138 lr 1.21e-04 skipped 0
+[1400/3000] 480s train KL 0.0997 lr 1.10e-04 skipped 0
+[1500/3000] 514s train KL 0.1084 lr 1.00e-04 skipped 0
+[1600/3000] 547s train KL 0.0954 lr 8.95e-05 skipped 0
+[1700/3000] 579s train KL 0.0986 lr 7.96e-05 skipped 0
+[1800/3000] 614s train KL 0.1016 lr 6.91e-05 skipped 0
+[1900/3000] 647s train KL 0.0968 lr 5.97e-05 skipped 0
+[2000/3000] 681s train KL 0.0974 lr 5.00e-05 skipped 0
+  dev KL 0.1033
+[2100/3000] 722s train KL 0.0979 lr 4.16e-05 skipped 0
+[2200/3000] 757s train KL 0.0965 lr 3.31e-05 skipped 0
+[2300/3000] 789s train KL 0.0986 lr 2.60e-05 skipped 0
+[2400/3000] 823s train KL 0.0948 lr 1.91e-05 skipped 0
+[2500/3000] 856s train KL 0.0990 lr 1.36e-05 skipped 0
+[2600/3000] 888s train KL 0.0984 lr 8.65e-06 skipped 0
+[2700/3000] 921s train KL 0.1048 lr 5.02e-06 skipped 0
+[2800/3000] 953s train KL 0.0980 lr 2.19e-06 skipped 0
+[2900/3000] 988s train KL 0.0898 lr 5.92e-07 skipped 0
+[3000/3000] 1021s train KL 0.0847 lr 0.00e+00 skipped 0
+  dev KL 0.0999
+dev KL after 0.0999
+SAVED models/Llama1B-qlora-iirc-s2

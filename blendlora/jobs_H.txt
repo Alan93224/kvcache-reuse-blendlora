@@ -1,0 +1,2 @@
+C_base_hotpotqa500 --model_path models/Llama-3.2-1B-Instruct --chunk_bos 1 --dataset hotpotqa --sample 500 --methods full,concat,blend:0.15
+L_qlora_hotpotqa500 --model_path models/Llama1B-qlora --chunk_bos 1 --dataset hotpotqa --sample 500 --methods concat

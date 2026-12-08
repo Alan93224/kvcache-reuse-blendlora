@@ -1,0 +1,22 @@
+{
+ "model_path": "models/abl_r64",
+ "dataset": "mhrag",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_abl_r64_mhrag",
+ "n": 500,
+ "seconds": 1934.7594954967499,
+ "results": {
+  "concat": {
+   "acc": 0.488,
+   "f1": 0.047167642801877595,
+   "rougeL": 0.0,
+   "ttft": 0.02007723505049944,
+   "frac": 0.027876186921410275
+  }
+ }
+}

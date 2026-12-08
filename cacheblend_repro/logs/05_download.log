@@ -1,0 +1,28 @@
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Still waiting to acquire lock on /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Downloading 'model-00003-of-00003.safetensors' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/NmVQgThqhsRkG2FlXLh-M51MilA=.5f86e15cb3ed9078e30ae6e72445e109d0e337d9cde59b9aeea4ce8e44e54a5d.incomplete'
+Downloading 'model-00002-of-00003.safetensors' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/D5-QTaCbl9VUFv9Wr0C28eFewRc=.a42716540ecb2385d371f2109835921ff535406cac8fe8ff28f2f0b5fc7895bd.incomplete'
+Downloading 'model-00001-of-00003.safetensors' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/Y6g195DXbsCiN_Ka1NwH6jyLkvc=.63654d601820b88b1fa8b4a98df5714f700fbc5b3df2cc4ecbabdced35096d31.incomplete'
+Downloading 'pytorch_model.bin.index.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/8TePU6wZ6PO52hlgkfCnTYnlMSI=.76fccc201c63903bcc555d59944b099e5cc7d336.incomplete'
+Downloading 'generation_config.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.cb0c9b6c64cf786052efdd1a4ae597337b2f2708.incomplete'
+Downloading 'config.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.c0519dc5f5cc99c2238a453da18994599c898b66.incomplete'
+Downloading 'special_tokens_map.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.451134b2ddc2e78555d1e857518c54b4bdc2e87d.incomplete'
+Downloading 'model.safetensors.index.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/yVzAsSxRSINSz-tQbpx-TLpfkLU=.361fa9d25a7f791e18ab531b3468ff8f2010642e.incomplete'
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/pytorch_model.bin.index.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/generation_config.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/config.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/special_tokens_map.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/model.safetensors.index.json
+Downloading 'tokenizer.model' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/7iVfz3cUOMr-hyjiqqRDHEwVBAM=.dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055.incomplete'
+Downloading 'tokenizer.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.1e9f59c515a01088e1f7f72b68ab99f92d15fb96.incomplete'
+Downloading 'tokenizer_config.json' to '/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.45992c38d59e58669636a8c36d81dc703aab7e7d.incomplete'
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/tokenizer.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/tokenizer_config.json
+Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/tokenizer.model
+Fetching 11 files:  73%|███████▎  | 8/11 [00:06<00:02,  1.29it/s]Fetching 11 files:  73%|███████▎  | 8/11 [00:20<00:07,  2.50s/it]Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/model-00003-of-00003.safetensors
+Fetching 11 files:  82%|████████▏ | 9/11 [03:30<00:46, 23.37s/it]Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/model-00002-of-00003.safetensors
+Fetching 11 files:  91%|█████████ | 10/11 [04:50<00:29, 29.04s/it]Download complete. Moving file to /root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2/model-00001-of-00003.safetensors
+Fetching 11 files: 100%|██████████| 11/11 [14:27<00:00, 78.87s/it]Fetching 11 files: 100%|██████████| 11/11 [14:27<00:00, 78.87s/it]
+/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2

@@ -1,0 +1,9 @@
+== musique model=Llama-3.2-1B-Instruct n=50 budget=0.05
+  gold_share       0.105
+  qfull_gold       0.231
+  qfull_mass_gold  0.167
+  qpic_gold        0.152
+  edge_recall      0.209
+  qpic_recall      0.575
+  rand_recall      0.050
+  doc_hit          0.920

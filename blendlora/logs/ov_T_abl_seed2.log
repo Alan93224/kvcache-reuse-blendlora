@@ -1,0 +1,41 @@
+SEED 2 LOSS kl TARGETS q
+trainable params 1048576 = 0.085% of 1.24B
+train 3000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/3000] 151s train KL 0.1994 lr 1.30e-04 skipped 0
+[200/3000] 305s train KL 0.1622 lr 1.98e-04 skipped 0
+[300/3000] 456s train KL 0.1291 lr 1.95e-04 skipped 0
+[400/3000] 606s train KL 0.1075 lr 1.91e-04 skipped 0
+[500/3000] 756s train KL 0.1011 lr 1.87e-04 skipped 0
+[600/3000] 907s train KL 0.0940 lr 1.81e-04 skipped 0
+[700/3000] 1058s train KL 0.0952 lr 1.75e-04 skipped 0
+[800/3000] 1200s train KL 0.0850 lr 1.67e-04 skipped 0
+[900/3000] 1319s train KL 0.0842 lr 1.59e-04 skipped 0
+[1000/3000] 1439s train KL 0.0818 lr 1.50e-04 skipped 0
+  dev KL 0.079
+[1100/3000] 1572s train KL 0.0823 lr 1.41e-04 skipped 0
+[1200/3000] 1686s train KL 0.0830 lr 1.31e-04 skipped 0
+[1300/3000] 1801s train KL 0.0744 lr 1.21e-04 skipped 0
+[1400/3000] 1919s train KL 0.0765 lr 1.10e-04 skipped 0
+[1500/3000] 2033s train KL 0.0762 lr 1.00e-04 skipped 0
+[1600/3000] 2145s train KL 0.0741 lr 8.95e-05 skipped 0
+[1700/3000] 2260s train KL 0.0748 lr 7.96e-05 skipped 0
+[1800/3000] 2378s train KL 0.0704 lr 6.91e-05 skipped 0
+[1900/3000] 2500s train KL 0.0634 lr 5.97e-05 skipped 0
+[2000/3000] 2622s train KL 0.0630 lr 5.00e-05 skipped 0
+  dev KL 0.0676
+[2100/3000] 2760s train KL 0.0624 lr 4.16e-05 skipped 0
+[2200/3000] 2875s train KL 0.0614 lr 3.31e-05 skipped 0
+[2300/3000] 2994s train KL 0.0677 lr 2.60e-05 skipped 0
+[2400/3000] 3110s train KL 0.0583 lr 1.91e-05 skipped 0
+[2500/3000] 3224s train KL 0.0672 lr 1.36e-05 skipped 0
+[2600/3000] 3339s train KL 0.0649 lr 8.65e-06 skipped 0
+[2700/3000] 3454s train KL 0.0612 lr 5.02e-06 skipped 0
+[2800/3000] 3574s train KL 0.0616 lr 2.19e-06 skipped 0
+[2900/3000] 3683s train KL 0.0617 lr 5.92e-07 skipped 0
+[3000/3000] 3802s train KL 0.0624 lr 0.00e+00 skipped 0
+  dev KL 0.0659
+dev KL after 0.0659
+SAVED /tmp/abl/seed2

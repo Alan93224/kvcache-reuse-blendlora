@@ -1,0 +1,7 @@
+14:45:53 start O_base_cb_musique
+14:45:53 start O_base_cb_wikimqa
+14:45:53 start O_base_musique500
+15:43:57 end O_base_cb_musique rc=0
+16:03:32 end O_base_cb_wikimqa rc=0
+17:13:13 end O_base_musique500 rc=0
+ALL_DONE

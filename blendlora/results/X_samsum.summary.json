@@ -1,0 +1,21 @@
+{
+ "dataset": "samsum",
+ "methods": "full,blend:0.18",
+ "limit": 0,
+ "out": "results/X_samsum",
+ "n": 200,
+ "seconds": 2571.2233378887177,
+ "metric": "RougeL",
+ "results": {
+  "full": {
+   "score": 0.38997893155134195,
+   "ttft": 0.774467282993719,
+   "frac": 1.0
+  },
+  "blend:0.18": {
+   "score": 0.38626499079077703,
+   "ttft": 0.25963153218850493,
+   "frac": 0.271283684630385
+  }
+ }
+}

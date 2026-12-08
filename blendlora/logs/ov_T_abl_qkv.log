@@ -1,0 +1,41 @@
+SEED 0 LOSS kl TARGETS qkv
+trainable params 2359296 = 0.191% of 1.24B
+train 3000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/3000] 124s train KL 0.1819 lr 1.30e-04 skipped 0
+[200/3000] 244s train KL 0.1276 lr 1.98e-04 skipped 0
+[300/3000] 362s train KL 0.0927 lr 1.95e-04 skipped 0
+[400/3000] 484s train KL 0.0876 lr 1.91e-04 skipped 0
+[500/3000] 609s train KL 0.0842 lr 1.87e-04 skipped 0
+[600/3000] 725s train KL 0.0772 lr 1.81e-04 skipped 0
+[700/3000] 850s train KL 0.0693 lr 1.75e-04 skipped 0
+[800/3000] 977s train KL 0.0748 lr 1.67e-04 skipped 0
+[900/3000] 1099s train KL 0.0689 lr 1.59e-04 skipped 0
+[1000/3000] 1226s train KL 0.0642 lr 1.50e-04 skipped 0
+  dev KL 0.0631
+[1100/3000] 1372s train KL 0.0694 lr 1.41e-04 skipped 0
+[1200/3000] 1491s train KL 0.0574 lr 1.31e-04 skipped 0
+[1300/3000] 1614s train KL 0.0577 lr 1.21e-04 skipped 0
+[1400/3000] 1737s train KL 0.0598 lr 1.10e-04 skipped 0
+[1500/3000] 1857s train KL 0.0610 lr 1.00e-04 skipped 0
+[1600/3000] 1981s train KL 0.0593 lr 8.95e-05 skipped 0
+[1700/3000] 2101s train KL 0.0561 lr 7.96e-05 skipped 0
+[1800/3000] 2222s train KL 0.0514 lr 6.91e-05 skipped 0
+[1900/3000] 2343s train KL 0.0486 lr 5.97e-05 skipped 0
+[2000/3000] 2469s train KL 0.0475 lr 5.00e-05 skipped 0
+  dev KL 0.0527
+[2100/3000] 2603s train KL 0.0459 lr 4.16e-05 skipped 0
+[2200/3000] 2729s train KL 0.0463 lr 3.31e-05 skipped 0
+[2300/3000] 2857s train KL 0.0442 lr 2.60e-05 skipped 0
+[2400/3000] 3017s train KL 0.0489 lr 1.91e-05 skipped 0
+[2500/3000] 3179s train KL 0.0464 lr 1.36e-05 skipped 0
+[2600/3000] 3338s train KL 0.0458 lr 8.65e-06 skipped 0
+[2700/3000] 3496s train KL 0.0469 lr 5.02e-06 skipped 0
+[2800/3000] 3656s train KL 0.0480 lr 2.19e-06 skipped 0
+[2900/3000] 3816s train KL 0.0482 lr 5.92e-07 skipped 0
+[3000/3000] 3979s train KL 0.0446 lr 0.00e+00 skipped 0
+  dev KL 0.0512
+dev KL after 0.0512
+SAVED /tmp/abl/qkv

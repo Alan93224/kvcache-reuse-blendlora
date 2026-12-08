@@ -1,0 +1,35 @@
+12-07 16:28:39 base probe done
+12-07 16:28:39 START T_qlora_iirc
+12-07 16:39:55 END   T_qlora_iirc rc=0
+dev KL after 0.0955
+12-07 16:39:55 START I_qlora_iirc
+12-07 16:52:34 START I_qlora_mus_iirc
+12-07 17:15:02 END   I_qlora_mus_iirc rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora", "dataset": "iirc", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_qlora_mus_iirc", "n": 500, "seconds": 1341.6857342720032, "results": {"concat": {"acc": 0.406, "f1": 0.09254895284911968, "rougeL": 0.0, "ttft": 0.020587388228625058, "frac": 0.028116420417868868}}}
+12-07 17:24:56 END   I_qlora_iirc rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora-iirc", "dataset": "iirc", "methods": "concat,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_qlora_iirc", "n": 500, "seconds": 2694.50643491745, "results": {"concat": {"acc": 0.392, "f1": 0.091882284426323, "rougeL": 0.0, "ttft": 0.020046659141778948, "frac": 0.028116420417868868}, "blend:0.15": {"acc": 0.376, "f1": 0.07965250215679363, "rougeL": 0.0, "ttft": 0.023075370110571383, "frac": 0.27656832442978757}}}
+12-07 17:24:56 ===== IIRC_DONE
+12-07 20:01:13 START B_ttft_base
+12-07 20:01:47 END   B_ttft_base rc=0
+  full         TTFT median    32.7 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    17.6 ms  frac 0.027  speedup vs full  1.86x
+  blend:0.05   TTFT median    18.2 ms  frac 0.190  speedup vs full  1.79x
+  blend:0.15   TTFT median    18.6 ms  frac 0.276  speedup vs full  1.75x
+12-07 20:01:47 START B_ttft_qlora
+12-07 20:02:08 END   B_ttft_qlora rc=0
+  concat       TTFT median    17.7 ms  frac 0.027
+  blend:0.15   TTFT median    18.9 ms  frac 0.276
+12-07 20:22:08 ===== IIRC2_DONE
+12-07 21:02:49 START T_qlora_iirc_s1
+12-07 21:02:49 START T_qlora_iirc_s2
+12-07 21:20:32 END   T_qlora_iirc_s2 rc=0
+dev KL after 0.0999
+12-07 21:20:32 START I_qlora_iirc_s2
+12-07 21:20:35 END   T_qlora_iirc_s1 rc=0
+dev KL after 0.1005
+12-07 21:20:35 START I_qlora_iirc_s1
+12-07 21:43:23 END   I_qlora_iirc_s2 rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora-iirc-s2", "dataset": "iirc", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_qlora_iirc_s2", "n": 500, "seconds": 1364.6013841629028, "results": {"concat": {"acc": 0.404, "f1": 0.09707485280010836, "rougeL": 0.0, "ttft": 0.022733934588730336, "frac": 0.028116420417868868}}}
+12-07 21:43:51 END   I_qlora_iirc_s1 rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora-iirc-s1", "dataset": "iirc", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_qlora_iirc_s1", "n": 500, "seconds": 1388.968902349472, "results": {"concat": {"acc": 0.388, "f1": 0.09408253409048803, "rougeL": 0.0, "ttft": 0.021333568152040242, "frac": 0.028116420417868868}}}
+12-07 21:43:51 ===== SEEDS_DONE

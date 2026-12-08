@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-qlora",
+ "dataset": "hotpotqa",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 500,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/L_qlora_hotpotqa500",
+ "n": 500,
+ "seconds": 1448.7834146022797,
+ "results": {
+  "concat": {
+   "acc": 0.412,
+   "f1": 0.11148627469114301,
+   "rougeL": 0.0,
+   "ttft": 0.023827174428850413,
+   "frac": 0.018847361277127543
+  }
+ }
+}

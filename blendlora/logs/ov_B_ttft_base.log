@@ -1,0 +1,5 @@
+== mhrag Llama-3.2-1B-Instruct n=37 tokens median=2286
+  full         TTFT median    87.8 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    19.1 ms  frac 0.028  speedup vs full  4.60x
+  blend:0.05   TTFT median    26.7 ms  frac 0.192  speedup vs full  3.28x
+  blend:0.15   TTFT median    35.8 ms  frac 0.277  speedup vs full  2.45x

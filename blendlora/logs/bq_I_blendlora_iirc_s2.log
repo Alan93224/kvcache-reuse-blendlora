@@ -1,0 +1,21 @@
+[1/500] 4s blend:0.15: acc=1.000 f1=0.091 rl=0.000 ttft=191ms
+[26/500] 98s blend:0.15: acc=0.346 f1=0.072 rl=0.000 ttft=40ms
+[51/500] 188s blend:0.15: acc=0.333 f1=0.069 rl=0.000 ttft=41ms
+[76/500] 276s blend:0.15: acc=0.355 f1=0.072 rl=0.000 ttft=37ms
+[101/500] 363s blend:0.15: acc=0.356 f1=0.075 rl=0.000 ttft=37ms
+[126/500] 457s blend:0.15: acc=0.373 f1=0.078 rl=0.000 ttft=37ms
+[151/500] 542s blend:0.15: acc=0.404 f1=0.086 rl=0.000 ttft=37ms
+[176/500] 635s blend:0.15: acc=0.386 f1=0.084 rl=0.000 ttft=37ms
+[201/500] 724s blend:0.15: acc=0.378 f1=0.082 rl=0.000 ttft=37ms
+[226/500] 814s blend:0.15: acc=0.381 f1=0.086 rl=0.000 ttft=37ms
+[251/500] 896s blend:0.15: acc=0.386 f1=0.090 rl=0.000 ttft=37ms
+[276/500] 983s blend:0.15: acc=0.377 f1=0.088 rl=0.000 ttft=37ms
+[301/500] 1070s blend:0.15: acc=0.382 f1=0.089 rl=0.000 ttft=37ms
+[326/500] 1160s blend:0.15: acc=0.380 f1=0.089 rl=0.000 ttft=36ms
+[351/500] 1250s blend:0.15: acc=0.379 f1=0.088 rl=0.000 ttft=36ms
+[376/500] 1345s blend:0.15: acc=0.375 f1=0.088 rl=0.000 ttft=37ms
+[401/500] 1423s blend:0.15: acc=0.369 f1=0.089 rl=0.000 ttft=36ms
+[426/500] 1499s blend:0.15: acc=0.378 f1=0.090 rl=0.000 ttft=36ms
+[451/500] 1576s blend:0.15: acc=0.386 f1=0.093 rl=0.000 ttft=36ms
+[476/500] 1655s blend:0.15: acc=0.391 f1=0.094 rl=0.000 ttft=36ms
+SUMMARY {"model_path": "models/Llama1B-blendlora-iirc-s2", "dataset": "iirc", "methods": "blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora_iirc_s2", "n": 500, "seconds": 1729.5792939662933, "results": {"blend:0.15": {"acc": 0.396, "f1": 0.0957017999862874, "rougeL": 0.0, "ttft": 0.03505617613717914, "frac": 0.27656832442978757}}}

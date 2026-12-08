@@ -1,0 +1,3 @@
+== iirc Llama1B-qlora-iirc n=37 tokens median=758
+  concat       TTFT median    17.7 ms  frac 0.027
+  blend:0.15   TTFT median    18.9 ms  frac 0.276

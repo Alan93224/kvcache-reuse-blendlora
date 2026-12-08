@@ -1,0 +1,28 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "cb_musique",
+ "methods": "concat,blend:0.15",
+ "chunk_bos": 0,
+ "sample": 0,
+ "limit": 0,
+ "max_new_tokens": 200,
+ "out": "results/C_base_nobos_cb_musique",
+ "n": 150,
+ "seconds": 1583.7400357723236,
+ "results": {
+  "concat": {
+   "acc": 0.04666666666666667,
+   "f1": 0.06220826911762034,
+   "rougeL": 0.0,
+   "ttft": 0.10240753497928382,
+   "frac": 0.0034830800924555002
+  },
+  "blend:0.15": {
+   "acc": 0.17333333333333334,
+   "f1": 0.09288647501144005,
+   "rougeL": 0.0,
+   "ttft": 0.3048432170351346,
+   "frac": 0.25876608284961045
+  }
+ }
+}

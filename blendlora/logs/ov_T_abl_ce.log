@@ -1,0 +1,41 @@
+SEED 0 LOSS ce TARGETS q
+trainable params 1048576 = 0.085% of 1.24B
+train 3000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/3000] 126s train KL 5.1360 lr 1.30e-04 skipped 0
+[200/3000] 253s train KL 1.0452 lr 1.98e-04 skipped 0
+[300/3000] 380s train KL 0.5789 lr 1.95e-04 skipped 0
+[400/3000] 508s train KL 0.5064 lr 1.91e-04 skipped 0
+[500/3000] 633s train KL 0.3506 lr 1.87e-04 skipped 0
+[600/3000] 761s train KL 0.4756 lr 1.81e-04 skipped 0
+[700/3000] 886s train KL 0.3633 lr 1.75e-04 skipped 0
+[800/3000] 1015s train KL 0.2687 lr 1.67e-04 skipped 0
+[900/3000] 1143s train KL 0.4148 lr 1.59e-04 skipped 0
+[1000/3000] 1269s train KL 0.2941 lr 1.50e-04 skipped 0
+  dev KL 0.453
+[1100/3000] 1418s train KL 0.3982 lr 1.41e-04 skipped 0
+[1200/3000] 1542s train KL 0.2994 lr 1.31e-04 skipped 0
+[1300/3000] 1667s train KL 0.3558 lr 1.21e-04 skipped 0
+[1400/3000] 1791s train KL 0.4332 lr 1.10e-04 skipped 0
+[1500/3000] 1918s train KL 0.2366 lr 1.00e-04 skipped 0
+[1600/3000] 2045s train KL 0.2807 lr 8.95e-05 skipped 0
+[1700/3000] 2173s train KL 0.2750 lr 7.96e-05 skipped 0
+[1800/3000] 2297s train KL 0.2124 lr 6.91e-05 skipped 0
+[1900/3000] 2418s train KL 0.2400 lr 5.97e-05 skipped 0
+[2000/3000] 2545s train KL 0.2338 lr 5.00e-05 skipped 0
+  dev KL 0.5795
+[2100/3000] 2694s train KL 0.3378 lr 4.16e-05 skipped 0
+[2200/3000] 2822s train KL 0.1862 lr 3.31e-05 skipped 0
+[2300/3000] 2950s train KL 0.1616 lr 2.60e-05 skipped 0
+[2400/3000] 3072s train KL 0.1990 lr 1.91e-05 skipped 0
+[2500/3000] 3198s train KL 0.2196 lr 1.36e-05 skipped 0
+[2600/3000] 3324s train KL 0.2159 lr 8.65e-06 skipped 0
+[2700/3000] 3449s train KL 0.2128 lr 5.02e-06 skipped 0
+[2800/3000] 3573s train KL 0.1800 lr 2.19e-06 skipped 0
+[2900/3000] 3699s train KL 0.1580 lr 5.92e-07 skipped 0
+[3000/3000] 3824s train KL 0.2129 lr 0.00e+00 skipped 0
+  dev KL 0.578
+dev KL after 0.578
+SAVED /tmp/abl/ce

@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-blendlora-iirc",
+ "dataset": "iirc",
+ "methods": "blend:0.05",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/I_blendlora_at05_iirc",
+ "n": 500,
+ "seconds": 1830.6736924648285,
+ "results": {
+  "blend:0.05": {
+   "acc": 0.398,
+   "f1": 0.09702900927642705,
+   "rougeL": 0.0,
+   "ttft": 0.04682472325861454,
+   "frac": 0.19156473957419848
+  }
+ }
+}

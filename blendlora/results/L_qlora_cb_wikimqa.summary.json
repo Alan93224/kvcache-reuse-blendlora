@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-qlora",
+ "dataset": "cb_wikimqa",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/L_qlora_cb_wikimqa",
+ "n": 200,
+ "seconds": 662.9853637218475,
+ "results": {
+  "concat": {
+   "acc": 0.305,
+   "f1": 0.08552485659956169,
+   "rougeL": 0.0,
+   "ttft": 0.03872973309829831,
+   "frac": 0.003725344145664623
+  }
+ }
+}

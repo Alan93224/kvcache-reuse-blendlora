@@ -1,0 +1,29 @@
+{
+ "model_path": "models/Llama1B-qlora-mhr",
+ "dataset": "mhrag",
+ "methods": "concat,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_qlora_mhr_mhrag",
+ "n": 500,
+ "seconds": 5660.847037315369,
+ "results": {
+  "concat": {
+   "acc": 0.472,
+   "f1": 0.04509792267796477,
+   "rougeL": 0.0,
+   "ttft": 0.03673832646757364,
+   "frac": 0.027876186921410275
+  },
+  "blend:0.15": {
+   "acc": 0.422,
+   "f1": 0.037993277592148614,
+   "rougeL": 0.0,
+   "ttft": 0.06494008337706328,
+   "frac": 0.2767965807630834
+  }
+ }
+}

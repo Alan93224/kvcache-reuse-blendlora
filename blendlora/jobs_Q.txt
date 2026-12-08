@@ -1,0 +1,1 @@
+Q_base_musique500 --model_path models/Llama-3.2-1B-Instruct --dataset musique --sample 500 --methods qfull:0.05,qfull:0.15,qfull0:0.05,qfull0:0.15 --chunk_bos 1

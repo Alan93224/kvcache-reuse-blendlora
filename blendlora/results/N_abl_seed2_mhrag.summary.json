@@ -1,0 +1,22 @@
+{
+ "model_path": "/tmp/abl/seed2",
+ "dataset": "mhrag",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_abl_seed2_mhrag",
+ "n": 500,
+ "seconds": 2719.7415783405304,
+ "results": {
+  "concat": {
+   "acc": 0.47,
+   "f1": 0.047911918191374935,
+   "rougeL": 0.0,
+   "ttft": 0.03540495427697897,
+   "frac": 0.027876186921410275
+  }
+ }
+}

@@ -1,0 +1,40 @@
+trainable params 1048576 = 0.085% of 1.24B
+train 3000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/3000] 110s train KL 0.2004 lr 1.30e-04 skipped 0
+[200/3000] 222s train KL 0.1549 lr 1.98e-04 skipped 0
+[300/3000] 393s train KL 0.1180 lr 1.95e-04 skipped 0
+[400/3000] 517s train KL 0.1061 lr 1.91e-04 skipped 0
+[500/3000] 631s train KL 0.1034 lr 1.87e-04 skipped 0
+[600/3000] 743s train KL 0.1021 lr 1.81e-04 skipped 0
+[700/3000] 852s train KL 0.0913 lr 1.75e-04 skipped 0
+[800/3000] 963s train KL 0.0939 lr 1.67e-04 skipped 0
+[900/3000] 1080s train KL 0.0861 lr 1.59e-04 skipped 0
+[1000/3000] 1197s train KL 0.0839 lr 1.50e-04 skipped 0
+  dev KL 0.0816
+[1100/3000] 1325s train KL 0.0886 lr 1.41e-04 skipped 0
+[1200/3000] 1439s train KL 0.0743 lr 1.31e-04 skipped 0
+[1300/3000] 1544s train KL 0.0757 lr 1.21e-04 skipped 0
+[1400/3000] 1650s train KL 0.0758 lr 1.10e-04 skipped 0
+[1500/3000] 1760s train KL 0.0771 lr 1.00e-04 skipped 0
+[1600/3000] 1875s train KL 0.0732 lr 8.95e-05 skipped 0
+[1700/3000] 1989s train KL 0.0696 lr 7.96e-05 skipped 0
+[1800/3000] 2100s train KL 0.0679 lr 6.91e-05 skipped 0
+[1900/3000] 2206s train KL 0.0643 lr 5.97e-05 skipped 0
+[2000/3000] 2316s train KL 0.0641 lr 5.00e-05 skipped 0
+  dev KL 0.0665
+[2100/3000] 2441s train KL 0.0606 lr 4.16e-05 skipped 0
+[2200/3000] 2553s train KL 0.0617 lr 3.31e-05 skipped 0
+[2300/3000] 2666s train KL 0.0582 lr 2.60e-05 skipped 0
+[2400/3000] 2781s train KL 0.0647 lr 1.91e-05 skipped 0
+[2500/3000] 2883s train KL 0.0616 lr 1.36e-05 skipped 0
+[2600/3000] 2994s train KL 0.0618 lr 8.65e-06 skipped 0
+[2700/3000] 3103s train KL 0.0620 lr 5.02e-06 skipped 0
+[2800/3000] 3216s train KL 0.0643 lr 2.19e-06 skipped 0
+[2900/3000] 3324s train KL 0.0634 lr 5.92e-07 skipped 0
+[3000/3000] 3435s train KL 0.0622 lr 0.00e+00 skipped 0
+  dev KL 0.0647
+dev KL after 0.0647
+SAVED models/Llama1B-qlora-mhr

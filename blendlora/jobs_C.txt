@@ -1,0 +1,5 @@
+C_base_cb_musique --model_path models/Llama-3.2-1B-Instruct --dataset cb_musique --methods full,concat,blend:0.05,blend:0.15 --chunk_bos 1
+C_base_cb_wikimqa --model_path models/Llama-3.2-1B-Instruct --dataset cb_wikimqa --methods full,concat,blend:0.05,blend:0.15 --chunk_bos 1
+C_base_samsum --model_path models/Llama-3.2-1B-Instruct --dataset samsum --methods full,concat,blend:0.05,blend:0.15 --chunk_bos 1 --max_new_tokens 128
+C_base_musique500 --model_path models/Llama-3.2-1B-Instruct --dataset musique --sample 500 --methods full,concat,blend:0.05,blend:0.15 --chunk_bos 1
+C_base_nobos_cb_musique --model_path models/Llama-3.2-1B-Instruct --dataset cb_musique --methods concat,blend:0.15 --chunk_bos 0

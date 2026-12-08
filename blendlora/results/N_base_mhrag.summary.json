@@ -1,0 +1,43 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "mhrag",
+ "methods": "full,concat,blend:0.05,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_base_mhrag",
+ "n": 500,
+ "seconds": 10544.3663854599,
+ "results": {
+  "full": {
+   "acc": 0.468,
+   "f1": 0.041178076406376364,
+   "rougeL": 0.0,
+   "ttft": 0.17243220527470113,
+   "frac": 1.0
+  },
+  "concat": {
+   "acc": 0.504,
+   "f1": 0.06624666238878359,
+   "rougeL": 0.0,
+   "ttft": 0.039161213226616386,
+   "frac": 0.027876186921410275
+  },
+  "blend:0.05": {
+   "acc": 0.5,
+   "f1": 0.0738911726325657,
+   "rougeL": 0.0,
+   "ttft": 0.05522974962368608,
+   "frac": 0.19173950500031767
+  },
+  "blend:0.15": {
+   "acc": 0.504,
+   "f1": 0.06403123045450082,
+   "rougeL": 0.0,
+   "ttft": 0.07069932733103633,
+   "frac": 0.2767965807630834
+  }
+ }
+}

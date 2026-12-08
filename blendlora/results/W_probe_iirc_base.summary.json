@@ -1,0 +1,36 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "iirc",
+ "methods": "full,concat,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 32,
+ "out": "results/W_probe_iirc_base",
+ "n": 500,
+ "seconds": 3996.5393619537354,
+ "results": {
+  "full": {
+   "acc": 0.356,
+   "f1": 0.09767463138607375,
+   "rougeL": 0.0,
+   "ttft": 0.060716951597481965,
+   "frac": 1.0
+  },
+  "concat": {
+   "acc": 0.266,
+   "f1": 0.08092406090329662,
+   "rougeL": 0.0,
+   "ttft": 0.027691107645630837,
+   "frac": 0.028116420417868868
+  },
+  "blend:0.15": {
+   "acc": 0.292,
+   "f1": 0.08353360567272686,
+   "rougeL": 0.0,
+   "ttft": 0.03532027276232839,
+   "frac": 0.27656832442978757
+  }
+ }
+}

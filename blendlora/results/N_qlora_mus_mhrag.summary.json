@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-qlora",
+ "dataset": "mhrag",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_qlora_mus_mhrag",
+ "n": 500,
+ "seconds": 3885.6588122844696,
+ "results": {
+  "concat": {
+   "acc": 0.456,
+   "f1": 0.038812824600154935,
+   "rougeL": 0.0,
+   "ttft": 0.0565562962628901,
+   "frac": 0.027876186921410275
+  }
+ }
+}

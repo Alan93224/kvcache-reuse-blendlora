@@ -1,0 +1,3 @@
+== mhrag Llama1B-qlora-mhr n=37 tokens median=2286
+  concat       TTFT median    23.5 ms  frac 0.028
+  blend:0.15   TTFT median    36.3 ms  frac 0.277

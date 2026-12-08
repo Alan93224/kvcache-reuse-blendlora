@@ -1,0 +1,74 @@
+SEED 0 LOSS kl TARGETS q
+trainable params 1048576 = 0.085% of 1.24B
+train 6000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/6000] 91s train KL 0.2005 lr 1.30e-04 skipped 0
+[200/6000] 177s train KL 0.1548 lr 1.99e-04 skipped 0
+[300/6000] 262s train KL 0.1179 lr 1.99e-04 skipped 0
+[400/6000] 346s train KL 0.1060 lr 1.98e-04 skipped 0
+[500/6000] 433s train KL 0.1032 lr 1.97e-04 skipped 0
+[600/6000] 521s train KL 0.1017 lr 1.95e-04 skipped 0
+[700/6000] 609s train KL 0.0907 lr 1.93e-04 skipped 0
+[800/6000] 697s train KL 0.0933 lr 1.91e-04 skipped 0
+[900/6000] 780s train KL 0.0856 lr 1.89e-04 skipped 0
+[1000/6000] 866s train KL 0.0831 lr 1.87e-04 skipped 0
+  dev KL 0.0813
+[1100/6000] 967s train KL 0.0875 lr 1.84e-04 skipped 0
+[1200/6000] 1054s train KL 0.0733 lr 1.81e-04 skipped 0
+[1300/6000] 1137s train KL 0.0741 lr 1.78e-04 skipped 0
+[1400/6000] 1215s train KL 0.0743 lr 1.74e-04 skipped 0
+[1500/6000] 1301s train KL 0.0760 lr 1.71e-04 skipped 0
+[1600/6000] 1382s train KL 0.0724 lr 1.67e-04 skipped 0
+[1700/6000] 1469s train KL 0.0680 lr 1.63e-04 skipped 0
+[1800/6000] 1557s train KL 0.0656 lr 1.59e-04 skipped 0
+[1900/6000] 1644s train KL 0.0616 lr 1.55e-04 skipped 0
+[2000/6000] 1732s train KL 0.0613 lr 1.50e-04 skipped 0
+  dev KL 0.0645
+[2100/6000] 1831s train KL 0.0589 lr 1.46e-04 skipped 0
+[2200/6000] 1919s train KL 0.0590 lr 1.41e-04 skipped 0
+[2300/6000] 2003s train KL 0.0549 lr 1.36e-04 skipped 0
+[2400/6000] 2088s train KL 0.0616 lr 1.31e-04 skipped 0
+[2500/6000] 2169s train KL 0.0585 lr 1.26e-04 skipped 0
+[2600/6000] 2253s train KL 0.0575 lr 1.21e-04 skipped 0
+[2700/6000] 2336s train KL 0.0578 lr 1.16e-04 skipped 0
+[2800/6000] 2426s train KL 0.0600 lr 1.10e-04 skipped 0
+[2900/6000] 2514s train KL 0.0587 lr 1.05e-04 skipped 0
+[3000/6000] 2606s train KL 0.0574 lr 1.00e-04 skipped 0
+  dev KL 0.0603
+[3100/6000] 2715s train KL 0.0563 lr 9.50e-05 skipped 0
+[3200/6000] 2810s train KL 0.0611 lr 8.95e-05 skipped 0
+[3300/6000] 2907s train KL 0.0597 lr 8.46e-05 skipped 0
+[3400/6000] 3000s train KL 0.0527 lr 7.92e-05 skipped 0
+[3500/6000] 3096s train KL 0.0523 lr 7.43e-05 skipped 0
+[3600/6000] 3184s train KL 0.0522 lr 6.91e-05 skipped 0
+[3700/6000] 3279s train KL 0.0492 lr 6.44e-05 skipped 0
+[3800/6000] 3378s train KL 0.0501 lr 5.93e-05 skipped 0
+[3900/6000] 3474s train KL 0.0539 lr 5.48e-05 skipped 0
+[4000/6000] 3571s train KL 0.0511 lr 5.00e-05 skipped 0
+  dev KL 0.0569
+[4100/6000] 3679s train KL 0.0470 lr 4.57e-05 skipped 0
+[4200/6000] 3785s train KL 0.0519 lr 4.12e-05 skipped 0
+[4300/6000] 3896s train KL 0.0482 lr 3.72e-05 skipped 0
+[4400/6000] 4009s train KL 0.0487 lr 3.31e-05 skipped 0
+[4500/6000] 4127s train KL 0.0492 lr 2.94e-05 skipped 0
+[4600/6000] 4238s train KL 0.0528 lr 2.57e-05 skipped 0
+[4700/6000] 4350s train KL 0.0486 lr 2.24e-05 skipped 0
+[4800/6000] 4456s train KL 0.0500 lr 1.91e-05 skipped 0
+[4900/6000] 4562s train KL 0.0507 lr 1.62e-05 skipped 0
+[5000/6000] 4667s train KL 0.0501 lr 1.34e-05 skipped 0
+  dev KL 0.0557
+[5100/6000] 4785s train KL 0.0511 lr 1.10e-05 skipped 0
+[5200/6000] 4891s train KL 0.0481 lr 8.65e-06 skipped 0
+[5300/6000] 4993s train KL 0.0473 lr 6.72e-06 skipped 0
+[5400/6000] 5088s train KL 0.0446 lr 4.89e-06 skipped 0
+[5500/6000] 5187s train KL 0.0501 lr 3.46e-06 skipped 0
+[5600/6000] 5284s train KL 0.0451 lr 2.19e-06 skipped 0
+[5700/6000] 5381s train KL 0.0473 lr 1.26e-06 skipped 0
+[5800/6000] 5480s train KL 0.0505 lr 5.48e-07 skipped 0
+[5900/6000] 5573s train KL 0.0496 lr 1.48e-07 skipped 0
+[6000/6000] 5670s train KL 0.0489 lr 0.00e+00 skipped 0
+  dev KL 0.0557
+dev KL after 0.0557
+SAVED /tmp/abl/n6000

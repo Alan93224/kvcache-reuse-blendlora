@@ -1,0 +1,268 @@
+⚠ Shard Index for nvidia/label/cuda-12.1.1/linux-64 not available, falling back to flat repodata
+Using Flat Repodata for nvidia/label/cuda-12.1.1/linux-64                                       ✔ Starting
+Using Flat Repodata for nvidia/label/cuda-12.1.1/linux-64                                 ✔ Done (0.0 sec)
+⚠ Shard Index for nvidia/label/cuda-12.1.1/noarch not available, falling back to flat repodata
+Using Flat Repodata for nvidia/label/cuda-12.1.1/noarch                                         ✔ Starting
+Using Flat Repodata for nvidia/label/cuda-12.1.1/noarch                                   ✔ Done (0.0 sec)
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (0.1 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (0.1 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (3.1 sec)
+Parsing Packages' Records                                                                 ✔ Done (3.7 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.5 sec)
+
+Transaction
+
+  Prefix: /opt/cacheblend_repro/env
+
+  Updating specs:
+
+   - python=3.9
+   - cuda-toolkit=12.1
+   - ninja
+   - pip
+
+
+  Package                       Version  Build                 Channel                       Size
+───────────────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+───────────────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                   4.5  20_gnu                conda-forge                   29kB
+  + bzip2                         1.0.8  hda65f42_10           conda-forge                  258kB
+  + ca-certificates          2026.11.20  hbd8a1cb_0            conda-forge                  124kB
+  + cuda-cccl                  12.1.109  0                     nvidia/label/cuda-12.1.1       1MB
+  + cuda-command-line-tools      12.1.1  0                     nvidia/label/cuda-12.1.1       1kB
+  + cuda-compiler                12.1.1  0                     nvidia/label/cuda-12.1.1       1kB
+  + cuda-cudart                12.1.105  0                     nvidia/label/cuda-12.1.1     193kB
+  + cuda-cudart-dev            12.1.105  0                     nvidia/label/cuda-12.1.1     381kB
+  + cuda-cudart-static         12.1.105  0                     nvidia/label/cuda-12.1.1     948kB
+  + cuda-cuobjdump             12.1.111  0                     nvidia/label/cuda-12.1.1     245kB
+  + cuda-cupti                 12.1.105  0                     nvidia/label/cuda-12.1.1      16MB
+  + cuda-cupti-static          12.1.105  0                     nvidia/label/cuda-12.1.1      12MB
+  + cuda-cuxxfilt              12.1.105  0                     nvidia/label/cuda-12.1.1     302kB
+  + cuda-documentation         12.1.105  0                     nvidia/label/cuda-12.1.1      91kB
+  + cuda-driver-dev            12.1.105  0                     nvidia/label/cuda-12.1.1      17kB
+  + cuda-gdb                   12.1.105  0                     nvidia/label/cuda-12.1.1       6MB
+  + cuda-libraries               12.1.1  0                     nvidia/label/cuda-12.1.1       2kB
+  + cuda-libraries-dev           12.1.1  0                     nvidia/label/cuda-12.1.1       2kB
+  + cuda-libraries-static        12.1.1  0                     nvidia/label/cuda-12.1.1       2kB
+  + cuda-nsight                12.1.105  0                     nvidia/label/cuda-12.1.1     119MB
+  + cuda-nsight-compute          12.1.1  0                     nvidia/label/cuda-12.1.1       1kB
+  + cuda-nvcc                  12.1.105  0                     nvidia/label/cuda-12.1.1      55MB
+  + cuda-nvdisasm              12.1.105  0                     nvidia/label/cuda-12.1.1      50MB
+  + cuda-nvml-dev              12.1.105  0                     nvidia/label/cuda-12.1.1      87kB
+  + cuda-nvprof                12.1.105  0                     nvidia/label/cuda-12.1.1       5MB
+  + cuda-nvprune               12.1.105  0                     nvidia/label/cuda-12.1.1      67kB
+  + cuda-nvrtc                 12.1.105  0                     nvidia/label/cuda-12.1.1      21MB
+  + cuda-nvrtc-dev             12.1.105  0                     nvidia/label/cuda-12.1.1      12kB
+  + cuda-nvrtc-static          12.1.105  0                     nvidia/label/cuda-12.1.1      18MB
+  + cuda-nvtx                  12.1.105  0                     nvidia/label/cuda-12.1.1      58kB
+  + cuda-nvvp                  12.1.105  0                     nvidia/label/cuda-12.1.1     120MB
+  + cuda-opencl                12.1.105  0                     nvidia/label/cuda-12.1.1      11kB
+  + cuda-opencl-dev            12.1.105  0                     nvidia/label/cuda-12.1.1      59kB
+  + cuda-profiler-api          12.1.105  0                     nvidia/label/cuda-12.1.1      19kB
+  + cuda-sanitizer-api         12.1.105  0                     nvidia/label/cuda-12.1.1      18MB
+  + cuda-toolkit                 12.1.1  0                     nvidia/label/cuda-12.1.1       2kB
+  + cuda-tools                   12.1.1  0                     nvidia/label/cuda-12.1.1       1kB
+  + cuda-visual-tools            12.1.1  0                     nvidia/label/cuda-12.1.1       1kB
+  + gds-tools                   1.6.1.9  0                     nvidia/label/cuda-12.1.1      43MB
+  + ld_impl_linux-64             2.46.1  default_hbd61a6d_103  conda-forge                  742kB
+  + libcublas                  12.1.3.1  0                     nvidia/label/cuda-12.1.1     367MB
+  + libcublas-dev              12.1.3.1  0                     nvidia/label/cuda-12.1.1      76kB
+  + libcublas-static           12.1.3.1  0                     nvidia/label/cuda-12.1.1     389MB
+  + libcufft                  11.0.2.54  0                     nvidia/label/cuda-12.1.1     108MB
+  + libcufft-dev              11.0.2.54  0                     nvidia/label/cuda-12.1.1      14kB
+  + libcufft-static           11.0.2.54  0                     nvidia/label/cuda-12.1.1     199MB
+  + libcufile                   1.6.1.9  0                     nvidia/label/cuda-12.1.1     783kB
+  + libcufile-dev               1.6.1.9  0                     nvidia/label/cuda-12.1.1      13kB
+  + libcufile-static            1.6.1.9  0                     nvidia/label/cuda-12.1.1       3MB
+  + libcurand                10.3.2.106  0                     nvidia/label/cuda-12.1.1      54MB
+  + libcurand-dev            10.3.2.106  0                     nvidia/label/cuda-12.1.1     460kB
+  + libcurand-static         10.3.2.106  0                     nvidia/label/cuda-12.1.1      55MB
+  + libcusolver              11.4.5.107  0                     nvidia/label/cuda-12.1.1     116MB
+  + libcusolver-dev          11.4.5.107  0                     nvidia/label/cuda-12.1.1      51kB
+  + libcusolver-static       11.4.5.107  0                     nvidia/label/cuda-12.1.1      76MB
+  + libcusparse              12.1.0.106  0                     nvidia/label/cuda-12.1.1     177MB
+  + libcusparse-dev          12.1.0.106  0                     nvidia/label/cuda-12.1.1     178MB
+  + libcusparse-static       12.1.0.106  0                     nvidia/label/cuda-12.1.1     185MB
+  + libexpat                     2.11.0  hd2095e1_0            conda-forge                   84kB
+  + libffi                        3.7.0  h81df57d_1            conda-forge                   68kB
+  + libgcc                       16.2.0  ha9f2e26_7            conda-forge                    1MB
+  + libgomp                      16.2.0  he0feb66_7            conda-forge                  641kB
+  + liblzma                       5.8.3  hb03c661_1            conda-forge                  113kB
+  + libnpp                    12.1.0.40  0                     nvidia/label/cuda-12.1.1     147MB
+  + libnpp-dev                12.1.0.40  0                     nvidia/label/cuda-12.1.1     525kB
+  + libnpp-static             12.1.0.40  0                     nvidia/label/cuda-12.1.1     143MB
+  + libnsl                        2.0.1  hb9d3cd8_1            conda-forge                   34kB
+  + libnvjitlink               12.1.105  0                     nvidia/label/cuda-12.1.1      18MB
+  + libnvjitlink-dev           12.1.105  0                     nvidia/label/cuda-12.1.1      15MB
+  + libnvjpeg                  12.2.0.2  0                     nvidia/label/cuda-12.1.1       3MB
+  + libnvjpeg-dev              12.2.0.2  0                     nvidia/label/cuda-12.1.1      13kB
+  + libnvjpeg-static           12.2.0.2  0                     nvidia/label/cuda-12.1.1       3MB
+  + libnvvm-samples            12.1.105  0                     nvidia/label/cuda-12.1.1      33kB
+  + libsqlite                    3.54.1  h0737f62_101          conda-forge                  980kB
+  + libstdcxx                    16.2.0  h934c35e_7            conda-forge                    7MB
+  + libuuid                      2.42.4  hcfc3c73_1            conda-forge                   36kB
+  + libxcrypt                    4.4.38  h280c20c_0            conda-forge                  102kB
+  + libzlib                       1.3.2  hc0fcb76_4            conda-forge                   64kB
+  + ncurses                         6.6  hdb14827_1            conda-forge                  911kB
+  + ninja                        1.13.2  h171cf75_1            conda-forge                  187kB
+  + nsight-compute           2023.1.1.4  0                     nvidia/label/cuda-12.1.1     808MB
+  + openssl                       3.6.5  h781a0a9_0            conda-forge                    3MB
+  + pip                            25.2  pyh8b19718_0          conda-forge                    1MB
+  + python                       3.9.23  hc30ae73_0_cpython    conda-forge                   24MB
+  + readline                        8.3  hd6e31c0_1            conda-forge                  349kB
+  + setuptools                   80.9.0  pyhff2d567_0          conda-forge                  749kB
+  + tk                           8.6.13  noxft_h1df4ec4_4      conda-forge                    4MB
+  + tzdata                        2026e  h5d301ff_0            conda-forge                  119kB
+  + wheel                        0.45.1  pyhd8ed1ab_1          conda-forge                   63kB
+  + zstd                          1.5.7  hb78ec9c_7            conda-forge                  601kB
+
+  Summary:
+
+  Install: 90 packages
+
+  Total download: 4GB
+
+───────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking cuda-documentation-12.1.105-0
+Linking libnvvm-samples-12.1.105-0
+Linking cuda-nvml-dev-12.1.105-0
+warning  libmamba [cuda-nvml-dev-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-cccl-12.1.109-0
+Linking cuda-driver-dev-12.1.105-0
+Linking cuda-profiler-api-12.1.105-0
+warning  libmamba [cuda-profiler-api-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-cudart-12.1.105-0
+Linking cuda-nvrtc-12.1.105-0
+Linking cuda-opencl-12.1.105-0
+Linking libcublas-12.1.3.1-0
+Linking libcufft-11.0.2.54-0
+Linking libcufile-1.6.1.9-0
+Linking libcurand-10.3.2.106-0
+Linking libcusolver-11.4.5.107-0
+Linking libcusparse-12.1.0.106-0
+Linking libnpp-12.1.0.40-0
+Linking libnvjitlink-12.1.105-0
+Linking libnvjpeg-12.2.0.2-0
+Linking cuda-cupti-12.1.105-0
+Linking cuda-cuobjdump-12.1.111-0
+warning  libmamba [cuda-cuobjdump-12.1.111-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-cuxxfilt-12.1.105-0
+warning  libmamba [cuda-cuxxfilt-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-nvcc-12.1.105-0
+warning  libmamba [cuda-nvcc-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-nvprune-12.1.105-0
+warning  libmamba [cuda-nvprune-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-gdb-12.1.105-0
+Linking cuda-nvdisasm-12.1.105-0
+warning  libmamba [cuda-nvdisasm-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-nvprof-12.1.105-0
+warning  libmamba [cuda-nvprof-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-nvtx-12.1.105-0
+warning  libmamba [cuda-nvtx-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-sanitizer-api-12.1.105-0
+warning  libmamba [cuda-sanitizer-api-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking nsight-compute-2023.1.1.4-0
+warning  libmamba [nsight-compute-2023.1.1.4-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-nsight-12.1.105-0
+warning  libmamba [cuda-nsight-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-cudart-dev-12.1.105-0
+Linking cuda-nvrtc-dev-12.1.105-0
+Linking cuda-opencl-dev-12.1.105-0
+Linking libcublas-dev-12.1.3.1-0
+Linking libcufft-dev-11.0.2.54-0
+Linking gds-tools-1.6.1.9-0
+Linking libcufile-dev-1.6.1.9-0
+Linking libcurand-dev-10.3.2.106-0
+Linking libcusolver-dev-11.4.5.107-0
+Linking libcusparse-dev-12.1.0.106-0
+warning  libmamba [libcusparse-dev-12.1.0.106-0] The following files were already present in the environment:
+    - lib/libcusparse.so.12
+    - lib/libcusparse.so.12.1.0.106
+Linking libnpp-dev-12.1.0.40-0
+Linking libnvjitlink-dev-12.1.105-0
+Linking libnvjpeg-dev-12.2.0.2-0
+Linking cuda-libraries-12.1.1-0
+Linking cuda-cupti-static-12.1.105-0
+Linking cuda-compiler-12.1.1-0
+Linking cuda-nvvp-12.1.105-0
+warning  libmamba [cuda-nvvp-12.1.105-0] The following files were already present in the environment:
+    - LICENSE
+Linking cuda-command-line-tools-12.1.1-0
+Linking cuda-nsight-compute-12.1.1-0
+Linking cuda-cudart-static-12.1.105-0
+Linking cuda-nvrtc-static-12.1.105-0
+Linking libcublas-static-12.1.3.1-0
+Linking libcufft-static-11.0.2.54-0
+Linking libcufile-static-1.6.1.9-0
+Linking libcurand-static-10.3.2.106-0
+Linking libcusolver-static-11.4.5.107-0
+Linking libcusparse-static-12.1.0.106-0
+Linking libnpp-static-12.1.0.40-0
+Linking libnvjpeg-static-12.2.0.2-0
+Linking cuda-libraries-dev-12.1.1-0
+Linking cuda-libraries-static-12.1.1-0
+Linking cuda-visual-tools-12.1.1-0
+Linking cuda-tools-12.1.1-0
+Linking cuda-toolkit-12.1.1-0
+Linking libzlib-1.3.2-hc0fcb76_4
+Linking libgomp-16.2.0-he0feb66_7
+Linking zstd-1.5.7-hb78ec9c_7
+Linking _openmp_mutex-4.5-20_gnu
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking bzip2-1.0.8-hda65f42_10
+Linking libnsl-2.0.1-hb9d3cd8_1
+Linking libexpat-2.11.0-hd2095e1_0
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking libffi-3.7.0-h81df57d_1
+Linking libsqlite-3.54.1-h0737f62_101
+Linking libxcrypt-4.4.38-h280c20c_0
+Linking liblzma-5.8.3-hb03c661_1
+Linking ncurses-6.6-hdb14827_1
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking readline-8.3-hd6e31c0_1
+Linking ninja-1.13.2-h171cf75_1
+Linking tzdata-2026e-h5d301ff_0
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking python-3.9.23-hc30ae73_0_cpython
+Linking wheel-0.45.1-pyhd8ed1ab_1
+Linking setuptools-80.9.0-pyhff2d567_0
+Linking pip-25.2-pyh8b19718_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /opt/cacheblend_repro/env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /opt/cacheblend_repro/env mycommand
+

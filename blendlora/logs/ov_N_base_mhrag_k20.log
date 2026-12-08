@@ -1,0 +1,21 @@
+[1/500] 48s full: acc=0.000 f1=0.000 rl=0.000 ttft=1034ms | concat: acc=0.000 f1=0.000 rl=0.000 ttft=121ms | blend:0.15: acc=0.000 f1=0.000 rl=0.000 ttft=285ms
+[26/500] 865s full: acc=0.423 f1=0.036 rl=0.000 ttft=639ms | concat: acc=0.385 f1=0.067 rl=0.000 ttft=85ms | blend:0.15: acc=0.423 f1=0.037 rl=0.000 ttft=254ms
+[51/500] 1657s full: acc=0.412 f1=0.033 rl=0.000 ttft=629ms | concat: acc=0.353 f1=0.048 rl=0.000 ttft=86ms | blend:0.15: acc=0.373 f1=0.038 rl=0.000 ttft=254ms
+[76/500] 2443s full: acc=0.421 f1=0.041 rl=0.000 ttft=625ms | concat: acc=0.408 f1=0.045 rl=0.000 ttft=86ms | blend:0.15: acc=0.382 f1=0.038 rl=0.000 ttft=251ms
+[101/500] 3194s full: acc=0.376 f1=0.034 rl=0.000 ttft=628ms | concat: acc=0.386 f1=0.039 rl=0.000 ttft=85ms | blend:0.15: acc=0.386 f1=0.045 rl=0.000 ttft=250ms
+[126/500] 3919s full: acc=0.421 f1=0.038 rl=0.000 ttft=625ms | concat: acc=0.437 f1=0.042 rl=0.000 ttft=85ms | blend:0.15: acc=0.429 f1=0.048 rl=0.000 ttft=249ms
+[151/500] 4483s full: acc=0.444 f1=0.036 rl=0.000 ttft=593ms | concat: acc=0.477 f1=0.059 rl=0.000 ttft=82ms | blend:0.15: acc=0.450 f1=0.052 rl=0.000 ttft=234ms
+[176/500] 4990s full: acc=0.426 f1=0.036 rl=0.000 ttft=549ms | concat: acc=0.472 f1=0.060 rl=0.000 ttft=76ms | blend:0.15: acc=0.438 f1=0.050 rl=0.000 ttft=218ms
+[201/500] 5556s full: acc=0.423 f1=0.038 rl=0.000 ttft=533ms | concat: acc=0.478 f1=0.063 rl=0.000 ttft=74ms | blend:0.15: acc=0.438 f1=0.050 rl=0.000 ttft=214ms
+[226/500] 6183s full: acc=0.442 f1=0.039 rl=0.000 ttft=531ms | concat: acc=0.482 f1=0.064 rl=0.000 ttft=74ms | blend:0.15: acc=0.438 f1=0.058 rl=0.000 ttft=214ms
+[251/500] 6916s full: acc=0.434 f1=0.038 rl=0.000 ttft=529ms | concat: acc=0.478 f1=0.061 rl=0.000 ttft=74ms | blend:0.15: acc=0.438 f1=0.060 rl=0.000 ttft=211ms
+[276/500] 7486s full: acc=0.435 f1=0.040 rl=0.000 ttft=527ms | concat: acc=0.489 f1=0.063 rl=0.000 ttft=74ms | blend:0.15: acc=0.449 f1=0.062 rl=0.000 ttft=211ms
+[301/500] 8178s full: acc=0.445 f1=0.041 rl=0.000 ttft=528ms | concat: acc=0.498 f1=0.063 rl=0.000 ttft=75ms | blend:0.15: acc=0.465 f1=0.065 rl=0.000 ttft=211ms
+[326/500] 8929s full: acc=0.445 f1=0.042 rl=0.000 ttft=535ms | concat: acc=0.494 f1=0.064 rl=0.000 ttft=75ms | blend:0.15: acc=0.460 f1=0.071 rl=0.000 ttft=213ms
+[351/500] 9607s full: acc=0.444 f1=0.046 rl=0.000 ttft=537ms | concat: acc=0.490 f1=0.063 rl=0.000 ttft=76ms | blend:0.15: acc=0.459 f1=0.074 rl=0.000 ttft=214ms
+[376/500] 10245s full: acc=0.447 f1=0.048 rl=0.000 ttft=535ms | concat: acc=0.497 f1=0.062 rl=0.000 ttft=75ms | blend:0.15: acc=0.465 f1=0.074 rl=0.000 ttft=213ms
+[401/500] 10947s full: acc=0.444 f1=0.046 rl=0.000 ttft=533ms | concat: acc=0.499 f1=0.060 rl=0.000 ttft=75ms | blend:0.15: acc=0.469 f1=0.075 rl=0.000 ttft=213ms
+[426/500] 11588s full: acc=0.444 f1=0.046 rl=0.000 ttft=532ms | concat: acc=0.502 f1=0.061 rl=0.000 ttft=75ms | blend:0.15: acc=0.467 f1=0.074 rl=0.000 ttft=212ms
+[451/500] 12197s full: acc=0.435 f1=0.045 rl=0.000 ttft=529ms | concat: acc=0.494 f1=0.061 rl=0.000 ttft=74ms | blend:0.15: acc=0.457 f1=0.071 rl=0.000 ttft=211ms
+[476/500] 12666s full: acc=0.437 f1=0.045 rl=0.000 ttft=521ms | concat: acc=0.494 f1=0.060 rl=0.000 ttft=73ms | blend:0.15: acc=0.456 f1=0.071 rl=0.000 ttft=208ms
+SUMMARY {"model_path": "models/Llama-3.2-1B-Instruct", "dataset": "mhrag_k20", "methods": "full,concat,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_base_mhrag_k20", "n": 500, "seconds": 13085.07014632225, "results": {"full": {"acc": 0.446, "f1": 0.045024648593566814, "rougeL": 0.0, "ttft": 0.5103541118688881, "frac": 1.0}, "concat": {"acc": 0.498, "f1": 0.06134707996264677, "rougeL": 0.0, "ttft": 0.0717373731918633, "frac": 0.01429382372803801}, "blend:0.15": {"acc": 0.464, "f1": 0.07304895314311778, "rougeL": 0.0, "ttft": 0.20375486036017537, "frac": 0.26678427145599426}}}

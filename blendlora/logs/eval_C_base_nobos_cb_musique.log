@@ -1,0 +1,7 @@
+[1/150] 16s concat: acc=0.000 f1=0.000 rl=0.000 ttft=383ms | blend:0.15: acc=1.000 f1=0.222 rl=0.000 ttft=229ms
+[26/150] 273s concat: acc=0.038 f1=0.066 rl=0.000 ttft=102ms | blend:0.15: acc=0.154 f1=0.115 rl=0.000 ttft=340ms
+[51/150] 544s concat: acc=0.039 f1=0.039 rl=0.000 ttft=97ms | blend:0.15: acc=0.118 f1=0.081 rl=0.000 ttft=315ms
+[76/150] 803s concat: acc=0.026 f1=0.048 rl=0.000 ttft=97ms | blend:0.15: acc=0.132 f1=0.097 rl=0.000 ttft=316ms
+[101/150] 1049s concat: acc=0.020 f1=0.041 rl=0.000 ttft=105ms | blend:0.15: acc=0.139 f1=0.086 rl=0.000 ttft=315ms
+[126/150] 1320s concat: acc=0.048 f1=0.056 rl=0.000 ttft=105ms | blend:0.15: acc=0.143 f1=0.087 rl=0.000 ttft=307ms
+SUMMARY {"model_path": "models/Llama-3.2-1B-Instruct", "dataset": "cb_musique", "methods": "concat,blend:0.15", "chunk_bos": 0, "sample": 0, "limit": 0, "max_new_tokens": 200, "out": "results/C_base_nobos_cb_musique", "n": 150, "seconds": 1583.7400357723236, "results": {"concat": {"acc": 0.04666666666666667, "f1": 0.06220826911762034, "rougeL": 0.0, "ttft": 0.10240753497928382, "frac": 0.0034830800924555002}, "blend:0.15": {"acc": 0.17333333333333334, "f1": 0.09288647501144005, "rougeL": 0.0, "ttft": 0.3048432170351346, "frac": 0.25876608284961045}}}

@@ -1,0 +1,29 @@
+{
+ "model_path": "models/Llama1B-blendlora-iirc",
+ "dataset": "iirc",
+ "methods": "blend:0.15,concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/I_blendlora_iirc",
+ "n": 500,
+ "seconds": 2440.8318421840668,
+ "results": {
+  "blend:0.15": {
+   "acc": 0.412,
+   "f1": 0.09918300860141421,
+   "rougeL": 0.0,
+   "ttft": 0.019944174073636533,
+   "frac": 0.27656832442978757
+  },
+  "concat": {
+   "acc": 0.376,
+   "f1": 0.09981248742431754,
+   "rougeL": 0.0,
+   "ttft": 0.01848381830379367,
+   "frac": 0.028116420417868868
+  }
+ }
+}

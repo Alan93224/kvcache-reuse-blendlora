@@ -1,0 +1,10 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:13<00:26, 13.23s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:27<00:13, 13.66s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:41<00:00, 14.18s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:41<00:00, 13.99s/it]
+[1/200] 9s full: 1.000 ttft=1361ms | blend:0.18: 1.000 ttft=285ms
+[26/200] 335s full: 0.442 ttft=813ms | blend:0.18: 0.415 ttft=268ms
+[51/200] 651s full: 0.402 ttft=779ms | blend:0.18: 0.397 ttft=261ms
+[76/200] 962s full: 0.397 ttft=769ms | blend:0.18: 0.402 ttft=257ms
+[101/200] 1298s full: 0.396 ttft=768ms | blend:0.18: 0.393 ttft=257ms
+[126/200] 1620s full: 0.381 ttft=775ms | blend:0.18: 0.381 ttft=261ms
+[151/200] 1946s full: 0.378 ttft=773ms | blend:0.18: 0.377 ttft=260ms
+[176/200] 2255s full: 0.385 ttft=775ms | blend:0.18: 0.381 ttft=260ms
+SUMMARY {"dataset": "samsum", "methods": "full,blend:0.18", "limit": 0, "out": "results/X_samsum", "n": 200, "seconds": 2571.2233378887177, "metric": "RougeL", "results": {"full": {"score": 0.38997893155134195, "ttft": 0.774467282993719, "frac": 1.0}, "blend:0.18": {"score": 0.38626499079077703, "ttft": 0.25963153218850493, "frac": 0.271283684630385}}}

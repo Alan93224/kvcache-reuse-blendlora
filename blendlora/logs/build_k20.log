@@ -1,0 +1,4 @@
+queries 2255 test 500 train 1755 evidence w/o article 0
+test qtypes Counter({'comparison_query': 187, 'inference_query': 176, 'temporal_query': 137})
+test answers [('Yes', 182), ('no', 117), ('Sam Bankman-Fried', 68), ('Google', 44), ('Sam Altman', 13), ('Consistent', 6)]
+mean gold 2.68470066518847

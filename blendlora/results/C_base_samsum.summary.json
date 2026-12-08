@@ -1,0 +1,42 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "samsum",
+ "methods": "full,concat,blend:0.05,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "max_new_tokens": 128,
+ "out": "results/C_base_samsum",
+ "n": 200,
+ "seconds": 12250.041241407394,
+ "results": {
+  "full": {
+   "acc": 0.0,
+   "f1": 0.0,
+   "rougeL": 0.061710451180956465,
+   "ttft": 1.2391633014194667,
+   "frac": 1.0
+  },
+  "concat": {
+   "acc": 0.0,
+   "f1": 0.0,
+   "rougeL": 0.11235193405187131,
+   "ttft": 0.13225091883912682,
+   "frac": 0.023468896223109003
+  },
+  "blend:0.05": {
+   "acc": 0.0,
+   "f1": 0.0,
+   "rougeL": 0.10849521401549957,
+   "ttft": 0.37991260739974675,
+   "frac": 0.18819038032978377
+  },
+  "blend:0.15": {
+   "acc": 0.0,
+   "f1": 0.0,
+   "rougeL": 0.08632989591882734,
+   "ttft": 0.5616352171450854,
+   "frac": 0.27363616625347165
+  }
+ }
+}

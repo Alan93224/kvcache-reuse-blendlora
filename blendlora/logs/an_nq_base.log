@@ -1,0 +1,9 @@
+== nq model=Llama-3.2-1B-Instruct n=50 budget=0.05
+  gold_share       0.085
+  qfull_gold       0.051
+  qfull_mass_gold  0.061
+  qpic_gold        0.055
+  edge_recall      0.204
+  qpic_recall      0.627
+  rand_recall      0.050
+  doc_hit          1.000

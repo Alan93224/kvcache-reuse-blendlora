@@ -1,0 +1,19 @@
+SEED 0 LOSS kl TARGETS q
+trainable params 1048576 = 0.085% of 1.24B
+train 1000 dev 40 from data/multihoprag/mhrag_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.02734375
+sanity max|dlogit| teacher-vs-engine full: 0.0
+dev KL before 0.2045
+[100/1000] 51s train KL 0.2005 lr 1.27e-04 skipped 0
+[200/1000] 102s train KL 0.1553 lr 1.81e-04 skipped 0
+[300/1000] 152s train KL 0.1193 lr 1.60e-04 skipped 0
+[400/1000] 203s train KL 0.1072 lr 1.31e-04 skipped 0
+[500/1000] 254s train KL 0.1059 lr 1.01e-04 skipped 0
+[600/1000] 305s train KL 0.1075 lr 6.91e-05 skipped 0
+[700/1000] 356s train KL 0.0979 lr 4.22e-05 skipped 0
+[800/1000] 407s train KL 0.1023 lr 1.91e-05 skipped 0
+[900/1000] 458s train KL 0.0958 lr 5.29e-06 skipped 0
+[1000/1000] 509s train KL 0.0985 lr 0.00e+00 skipped 0
+  dev KL 0.0932
+dev KL after 0.0932
+SAVED models/abl_n1000

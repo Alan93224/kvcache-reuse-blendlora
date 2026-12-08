@@ -1,0 +1,47 @@
+SEED 1 LOSS kl TARGETS q STUDENT blend:0.15
+MODEL /root/blendlora/models/Llama-3.2-1B-Instruct CHUNK_BOS True
+trainable params 1048576 = 0.085% of 1.24B
+train 3000 dev 40 from data/iirc/iirc_train.jsonl
+sanity max|dlogit| student-vs-engine concat: 0.046875
+sanity max|dlogit| teacher-vs-engine full: 0.0
+sanity blend-student-vs-engine max|dlogit| 0.0312 argmax same True
+sanity blend-student-vs-engine max|dlogit| 0.0195 argmax same True
+sanity blend-student-vs-engine max|dlogit| 0.0469 argmax same True
+sanity blend-student-vs-engine max|dlogit| 0.0312 argmax same True
+sanity blend-student-vs-engine max|dlogit| 0.0312 argmax same True
+dev KL before 0.1891
+[100/3000] 79s train KL 0.1611 lr 1.30e-04 skipped 0
+[200/3000] 159s train KL 0.1272 lr 1.98e-04 skipped 0
+[300/3000] 237s train KL 0.1118 lr 1.95e-04 skipped 0
+[400/3000] 314s train KL 0.1034 lr 1.91e-04 skipped 0
+[500/3000] 391s train KL 0.0959 lr 1.87e-04 skipped 0
+[600/3000] 467s train KL 0.0898 lr 1.81e-04 skipped 0
+[700/3000] 545s train KL 0.0928 lr 1.75e-04 skipped 0
+[800/3000] 621s train KL 0.0777 lr 1.67e-04 skipped 0
+[900/3000] 698s train KL 0.0774 lr 1.59e-04 skipped 0
+[1000/3000] 775s train KL 0.0722 lr 1.50e-04 skipped 0
+  dev KL 0.0792
+[1100/3000] 868s train KL 0.0702 lr 1.41e-04 skipped 0
+[1200/3000] 944s train KL 0.0750 lr 1.31e-04 skipped 0
+[1300/3000] 1023s train KL 0.0665 lr 1.21e-04 skipped 0
+[1400/3000] 1101s train KL 0.0711 lr 1.10e-04 skipped 0
+[1500/3000] 1183s train KL 0.0660 lr 1.00e-04 skipped 0
+[1600/3000] 1259s train KL 0.0738 lr 8.95e-05 skipped 0
+[1700/3000] 1338s train KL 0.0623 lr 7.96e-05 skipped 0
+[1800/3000] 1415s train KL 0.0718 lr 6.91e-05 skipped 0
+[1900/3000] 1490s train KL 0.0637 lr 5.97e-05 skipped 0
+[2000/3000] 1569s train KL 0.0661 lr 5.00e-05 skipped 0
+  dev KL 0.0712
+[2100/3000] 1659s train KL 0.0635 lr 4.16e-05 skipped 0
+[2200/3000] 1737s train KL 0.0607 lr 3.31e-05 skipped 0
+[2300/3000] 1814s train KL 0.0628 lr 2.60e-05 skipped 0
+[2400/3000] 1890s train KL 0.0654 lr 1.91e-05 skipped 0
+[2500/3000] 1967s train KL 0.0637 lr 1.36e-05 skipped 0
+[2600/3000] 2049s train KL 0.0715 lr 8.65e-06 skipped 0
+[2700/3000] 2126s train KL 0.0618 lr 5.02e-06 skipped 0
+[2800/3000] 2203s train KL 0.0621 lr 2.19e-06 skipped 0
+[2900/3000] 2286s train KL 0.0625 lr 5.92e-07 skipped 1
+[3000/3000] 2356s train KL 0.0599 lr 0.00e+00 skipped 1
+  dev KL 0.0686
+dev KL after 0.0686
+SAVED models/Llama1B-blendlora-iirc-s1

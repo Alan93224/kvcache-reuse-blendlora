@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-qlora",
+ "dataset": "musique",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 500,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/L_qlora_musique500",
+ "n": 500,
+ "seconds": 1487.5132274627686,
+ "results": {
+  "concat": {
+   "acc": 0.124,
+   "f1": 0.05731935488791474,
+   "rougeL": 0.0,
+   "ttft": 0.021873796708881853,
+   "frac": 0.010625758918508999
+  }
+ }
+}

@@ -1,0 +1,122 @@
+12-07 03:55:22 ===== overnight start
+0 MiB, 0 %
+csi-cephfs-node.1@ca443b17-b515-4af2-b989-241fafb5b645.cephfs-nvme=/volumes/csi/csi-vol-ad5bfd11-625a-415e-a540-984b2a282a2f/0961bccd-bbb4-48b6-a1ac-f790e5e227e6  128G  120G  8.5G  94% /root
+12-07 03:55:22 START N_base_mhrag
+12-07 03:55:22 START N_qlora_mus_mhrag
+12-07 03:55:22 START T_qlora_mhr
+12-07 04:54:05 END   T_qlora_mhr rc=0
+dev KL before 0.2045
+  dev KL 0.0816
+  dev KL 0.0665
+  dev KL 0.0647
+dev KL after 0.0647
+SAVED models/Llama1B-qlora-mhr
+12-07 04:54:05 START N_qlora_mhr_mhrag
+12-07 05:00:32 END   N_qlora_mus_mhrag rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_qlora_mus_mhrag", "n": 500, "seconds": 3885.6588122844696, "results": {"concat": {"acc": 0.456, "f1": 0.038812824600154935, "rougeL": 0.0, "ttft": 0.0565562962628901, "frac": 0.027876186921410275}}}
+12-07 06:28:32 END   N_qlora_mhr_mhrag rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora-mhr", "dataset": "mhrag", "methods": "concat,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_qlora_mhr_mhrag", "n": 500, "seconds": 5660.847037315369, "results": {"concat": {"acc": 0.472, "f1": 0.04509792267796477, "rougeL": 0.0, "ttft": 0.03673832646757364, "frac": 0.0278761869214102
+12-07 06:51:32 END   N_base_mhrag rc=0
+SUMMARY {"model_path": "models/Llama-3.2-1B-Instruct", "dataset": "mhrag", "methods": "full,concat,blend:0.05,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_base_mhrag", "n": 500, "seconds": 10544.3663854599, "results": {"full": {"acc": 0.468, "f1": 0.041178076406376364, "rougeL": 0.0, "ttft": 0.17243220527470113, "frac": 1.0},
+12-07 06:51:32 START T_abl_r4
+12-07 07:17:53 END   T_abl_r4 rc=0
+dev KL before 0.2045
+  dev KL 0.095
+  dev KL 0.082
+  dev KL 0.0805
+dev KL after 0.0805
+SAVED models/abl_r4
+12-07 07:17:53 START N_abl_r4_mhrag
+12-07 07:49:55 END   N_abl_r4_mhrag rc=0
+SUMMARY {"model_path": "models/abl_r4", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_r4_mhrag", "n": 500, "seconds": 1916.7573850154877, "results": {"concat": {"acc": 0.468, "f1": 0.04786123533294582, "rougeL": 0.0, "ttft": 0.019166309770196677, "frac": 0.027876186921410275}}}
+12-07 07:49:56 START T_abl_r64
+12-07 08:16:26 END   T_abl_r64 rc=0
+dev KL before 0.2045
+  dev KL 0.0726
+  dev KL 0.0584
+  dev KL 0.0563
+dev KL after 0.0563
+SAVED models/abl_r64
+12-07 08:16:26 START N_abl_r64_mhrag
+12-07 08:48:47 END   N_abl_r64_mhrag rc=0
+SUMMARY {"model_path": "models/abl_r64", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_r64_mhrag", "n": 500, "seconds": 1934.7594954967499, "results": {"concat": {"acc": 0.488, "f1": 0.047167642801877595, "rougeL": 0.0, "ttft": 0.02007723505049944, "frac": 0.027876186921410275}}}
+12-07 08:48:47 START T_abl_n1000
+12-07 08:57:57 END   T_abl_n1000 rc=0
+dev KL before 0.2045
+  dev KL 0.0932
+dev KL after 0.0932
+SAVED models/abl_n1000
+12-07 08:57:57 START N_abl_n1000_mhrag
+12-07 09:29:21 END   N_abl_n1000_mhrag rc=0
+SUMMARY {"model_path": "models/abl_n1000", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_n1000_mhrag", "n": 500, "seconds": 1878.2783777713776, "results": {"concat": {"acc": 0.484, "f1": 0.05010110576757777, "rougeL": 0.0, "ttft": 0.0194774926379323, "frac": 0.027876186921410275}}}
+12-07 09:29:21 START B_ttft_base
+12-07 09:29:58 END   B_ttft_base rc=0
+12-07 09:29:58 START B_ttft_qlora
+12-07 09:30:23 END   B_ttft_qlora rc=0
+12-07 09:30:23 ===== OVERNIGHT_DONE
+12-07 09:32:11 ===== part2 start
+12-07 09:32:11 START N_base_mhrag_k20
+12-07 09:32:11 START T_abl_seed1
+12-07 09:32:11 START T_abl_ce
+12-07 10:37:55 END   T_abl_ce rc=0
+dev KL before 0.2045
+  dev KL 0.453
+  dev KL 0.5795
+  dev KL 0.578
+dev KL after 0.578
+SAVED /tmp/abl/ce
+12-07 10:37:55 START N_abl_ce_mhrag
+12-07 10:46:07 END   T_abl_seed1 rc=0
+dev KL before 0.2045
+  dev KL 0.0794
+  dev KL 0.0678
+  dev KL 0.0657
+dev KL after 0.0657
+SAVED /tmp/abl/seed1
+12-07 10:46:07 START N_abl_seed1_mhrag
+12-07 10:59:03 END   N_abl_ce_mhrag rc=0
+SUMMARY {"model_path": "/tmp/abl/ce", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_ce_mhrag", "n": 500, "seconds": 1262.1733937263489, "results": {"concat": {"acc": 0.85, "f1": 0.8507142857142856, "rougeL": 0.0, "ttft": 0.0527236160337925, "frac": 0.027876186921410275}}}
+12-07 10:59:04 START T_abl_qkv
+12-07 11:46:26 END   N_abl_seed1_mhrag rc=0
+SUMMARY {"model_path": "/tmp/abl/seed1", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_seed1_mhrag", "n": 500, "seconds": 3612.425270795822, "results": {"concat": {"acc": 0.484, "f1": 0.04727989945550812, "rougeL": 0.0, "ttft": 0.05495267634838819, "frac": 0.027876186921410275}}}
+12-07 11:46:26 START T_abl_seed2
+12-07 12:06:50 END   T_abl_qkv rc=0
+dev KL before 0.2045
+  dev KL 0.0631
+  dev KL 0.0527
+  dev KL 0.0512
+dev KL after 0.0512
+SAVED /tmp/abl/qkv
+12-07 12:06:50 START N_abl_qkv_mhrag
+12-07 12:51:08 END   T_abl_seed2 rc=0
+dev KL before 0.2045
+  dev KL 0.079
+  dev KL 0.0676
+  dev KL 0.0659
+dev KL after 0.0659
+SAVED /tmp/abl/seed2
+12-07 12:51:08 START N_abl_seed2_mhrag
+12-07 13:06:09 END   N_abl_qkv_mhrag rc=0
+SUMMARY {"model_path": "/tmp/abl/qkv", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_qkv_mhrag", "n": 500, "seconds": 3552.814908027649, "results": {"concat": {"acc": 0.472, "f1": 0.04509399513794995, "rougeL": 0.0, "ttft": 0.055090776275843384, "frac": 0.027876186921410275}}}
+12-07 13:10:55 END   N_base_mhrag_k20 rc=0
+SUMMARY {"model_path": "models/Llama-3.2-1B-Instruct", "dataset": "mhrag_k20", "methods": "full,concat,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_base_mhrag_k20", "n": 500, "seconds": 13085.07014632225, "results": {"full": {"acc": 0.446, "f1": 0.045024648593566814, "rougeL": 0.0, "ttft": 0.5103541118688881, "frac": 1.0}, "c
+12-07 13:10:55 START N_qlora_mhr_mhrag_k20
+12-07 13:36:35 END   N_abl_seed2_mhrag rc=0
+SUMMARY {"model_path": "/tmp/abl/seed2", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_seed2_mhrag", "n": 500, "seconds": 2719.7415783405304, "results": {"concat": {"acc": 0.47, "f1": 0.047911918191374935, "rougeL": 0.0, "ttft": 0.03540495427697897, "frac": 0.027876186921410275}}}
+12-07 13:36:35 START T_abl_n6000
+12-07 15:12:10 END   T_abl_n6000 rc=0
+dev KL before 0.2045
+  dev KL 0.0813
+  dev KL 0.0645
+  dev KL 0.0603
+  dev KL 0.0569
+  dev KL 0.0557
+  dev KL 0.0557
+dev KL after 0.0557
+SAVED /tmp/abl/n6000
+12-07 15:12:10 START N_abl_n6000_mhrag
+12-07 15:22:37 END   N_qlora_mhr_mhrag_k20 rc=0
+SUMMARY {"model_path": "models/Llama1B-qlora-mhr", "dataset": "mhrag_k20", "methods": "concat,blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_qlora_mhr_mhrag_k20", "n": 500, "seconds": 7896.196268796921, "results": {"concat": {"acc": 0.462, "f1": 0.0459887756579546, "rougeL": 0.0, "ttft": 0.05518768050149083, "frac": 0.014293823
+12-07 16:01:10 END   N_abl_n6000_mhrag rc=0
+SUMMARY {"model_path": "/tmp/abl/n6000", "dataset": "mhrag", "methods": "concat", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/N_abl_n6000_mhrag", "n": 500, "seconds": 2933.143046140671, "results": {"concat": {"acc": 0.478, "f1": 0.04727062973914145, "rougeL": 0.0, "ttft": 0.03667500926926732, "frac": 0.027876186921410275}}}
+12-07 16:14:03 ===== PART2_DONE

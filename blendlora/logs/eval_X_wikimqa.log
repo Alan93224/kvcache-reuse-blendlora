@@ -1,0 +1,10 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:13<00:27, 13.75s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:29<00:14, 14.90s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:42<00:00, 14.16s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:42<00:00, 14.25s/it]
+[1/200] 6s full: 0.000 ttft=2406ms | blend:0.18: 0.000 ttft=600ms
+[26/200] 139s full: 0.132 ttft=1690ms | blend:0.18: 0.162 ttft=484ms
+[51/200] 269s full: 0.277 ttft=1682ms | blend:0.18: 0.248 ttft=484ms
+[76/200] 403s full: 0.295 ttft=1677ms | blend:0.18: 0.255 ttft=484ms
+[101/200] 539s full: 0.277 ttft=1671ms | blend:0.18: 0.244 ttft=482ms
+[126/200] 677s full: 0.279 ttft=1675ms | blend:0.18: 0.252 ttft=484ms
+[151/200] 811s full: 0.278 ttft=1677ms | blend:0.18: 0.243 ttft=484ms
+[176/200] 946s full: 0.271 ttft=1678ms | blend:0.18: 0.246 ttft=484ms
+SUMMARY {"dataset": "wikimqa", "methods": "full,blend:0.18", "limit": 0, "out": "results/X_wikimqa", "n": 200, "seconds": 1067.6712205410004, "metric": "F1(CacheBlend)", "results": {"full": {"score": 0.2644495183864059, "ttft": 1.679240796500817, "frac": 1.0}, "blend:0.18": {"score": 0.24117146966411912, "ttft": 0.484993013702333, "frac": 0.2312965924049088}}}

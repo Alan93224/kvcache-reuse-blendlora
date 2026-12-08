@@ -1,0 +1,2 @@
+L_qlora_musique500 --model_path models/Llama1B-qlora --chunk_bos 1 --methods concat --dataset musique --sample 500
+L_qlora_cb_wikimqa --model_path models/Llama1B-qlora --chunk_bos 1 --methods concat --dataset cb_wikimqa

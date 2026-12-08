@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 12-04 23:49:09 llm_engine.py:98] Initializing an LLM engine (v0.4.1) with config: model='/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2', speculative_config=None, tokenizer='/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='outlines'), seed=0)
+INFO 12-04 23:49:09 utils.py:608] Found nccl from library /lib/x86_64-linux-gnu/libnccl.so.2
+INFO 12-04 23:49:10 selector.py:65] Cannot use FlashAttention backend for Volta and Turing GPUs.
+INFO 12-04 23:49:10 selector.py:33] Using XFormers backend.
+Traceback (most recent call last):
+  File "/root/cacheblend_repro/CacheBlend/example/blend.py", line 8, in <module>
+    llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"),
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/entrypoints/llm.py", line 118, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 277, in from_engine_args
+    engine = cls(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 148, in __init__
+    self.model_executor = executor_class(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/executor/executor_base.py", line 41, in __init__
+    self._init_executor()
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/executor/gpu_executor.py", line 22, in _init_executor
+    self._init_non_spec_worker()
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/executor/gpu_executor.py", line 50, in _init_non_spec_worker
+    self.driver_worker.init_device()
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/worker/worker.py", line 112, in init_device
+    _check_if_gpu_supports_dtype(self.model_config.dtype)
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/worker/worker.py", line 333, in _check_if_gpu_supports_dtype
+    raise ValueError(
+ValueError: Bfloat16 is only supported on GPUs with compute capability of at least 8.0. Your Tesla V100-PCIE-32GB GPU has compute capability 7.0. You can use float16 instead by explicitly setting the`dtype` flag in CLI, for example: --dtype=half.

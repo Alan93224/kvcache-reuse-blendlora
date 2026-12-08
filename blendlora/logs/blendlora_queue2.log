@@ -1,0 +1,40 @@
+12-08 16:53:17 START T_blendlora_iirc_s2
+12-08 16:53:17 START T_blendlora_iirc_s1
+12-08 16:53:17 START T_blendlora05_iirc
+12-08 16:53:17 START I_base_blend05_iirc
+12-08 17:25:57 END   I_base_blend05_iirc rc=0
+SUMMARY {"model_path": "models/Llama-3.2-1B-Instruct", "dataset": "iirc", "methods": "blend:0.05", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_base_blend05_iirc", "n": 500, "seconds": 1906.7673742771149, "results": {"blend:0.05": {"acc": 0.34, "f1": 0.09205153637374439, "rougeL": 0.0, "ttft": 0.0748973396383226, "frac": 0.19156473957419848}}}
+12-08 17:25:57 START I_blendlora_at05_iirc
+12-08 17:33:33 END   T_blendlora05_iirc rc=0
+dev KL after 0.0845
+12-08 17:33:33 START I_blendlora05_iirc
+12-08 17:34:08 END   T_blendlora_iirc_s2 rc=0
+dev KL after 0.0663
+12-08 17:34:08 START I_blendlora_iirc_s2
+12-08 17:34:10 END   T_blendlora_iirc_s1 rc=0
+dev KL after 0.0686
+12-08 17:34:10 START I_blendlora_iirc_s1
+12-08 17:56:33 END   I_blendlora_at05_iirc rc=0
+SUMMARY {"model_path": "models/Llama1B-blendlora-iirc", "dataset": "iirc", "methods": "blend:0.05", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora_at05_iirc", "n": 500, "seconds": 1830.6736924648285, "results": {"blend:0.05": {"acc": 0.398, "f1": 0.09702900927642705, "rougeL": 0.0, "ttft": 0.04682472325861454, "frac": 0.19156473957419848}}}
+12-08 18:02:59 END   I_blendlora_iirc_s1 rc=0
+SUMMARY {"model_path": "models/Llama1B-blendlora-iirc-s1", "dataset": "iirc", "methods": "blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora_iirc_s1", "n": 500, "seconds": 1720.9785368442535, "results": {"blend:0.15": {"acc": 0.39, "f1": 0.09737777508589415, "rougeL": 0.0, "ttft": 0.040705416765064, "frac": 0.27656832442978757}}}
+12-08 18:03:05 END   I_blendlora_iirc_s2 rc=0
+SUMMARY {"model_path": "models/Llama1B-blendlora-iirc-s2", "dataset": "iirc", "methods": "blend:0.15", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora_iirc_s2", "n": 500, "seconds": 1729.5792939662933, "results": {"blend:0.15": {"acc": 0.396, "f1": 0.0957017999862874, "rougeL": 0.0, "ttft": 0.03505617613717914, "frac": 0.27656832442978757}}}
+12-08 18:03:12 END   I_blendlora05_iirc rc=0
+SUMMARY {"model_path": "models/Llama1B-blendlora05-iirc", "dataset": "iirc", "methods": "blend:0.05", "chunk_bos": 1, "sample": 0, "limit": 0, "pos": 0, "max_new_tokens": 200, "out": "results/I_blendlora05_iirc", "n": 500, "seconds": 1772.4499652385712, "results": {"blend:0.05": {"acc": 0.404, "f1": 0.09671105895562364, "rougeL": 0.0, "ttft": 0.03573977212980389, "frac": 0.19156473957419848}}}
+12-08 18:03:12 training/evals done; isolated TTFT next
+12-08 18:03:12 START B_ttft_base_iirc
+12-08 18:03:47 END   B_ttft_base_iirc rc=0
+12-08 18:03:47 START B_ttft_blendlora_iirc
+12-08 18:04:16 END   B_ttft_blendlora_iirc rc=0
+== iirc Llama-3.2-1B-Instruct n=37 tokens median=758
+  full         TTFT median    32.6 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    18.9 ms  frac 0.027  speedup vs full  1.73x
+  blend:0.05   TTFT median    19.0 ms  frac 0.190  speedup vs full  1.72x
+  blend:0.15   TTFT median    19.2 ms  frac 0.276  speedup vs full  1.69x
+== iirc Llama1B-blendlora-iirc n=37 tokens median=758
+  full         TTFT median    32.6 ms  frac 1.000  speedup vs full  1.00x
+  concat       TTFT median    17.9 ms  frac 0.027  speedup vs full  1.82x
+  blend:0.05   TTFT median    18.8 ms  frac 0.190  speedup vs full  1.73x
+  blend:0.15   TTFT median    19.4 ms  frac 0.276  speedup vs full  1.68x
+12-08 18:04:16 ===== BLENDLORA2_DONE

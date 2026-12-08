@@ -1,0 +1,22 @@
+{
+ "model_path": "models/Llama1B-qlora-iirc-s1",
+ "dataset": "iirc",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/I_qlora_iirc_s1",
+ "n": 500,
+ "seconds": 1388.968902349472,
+ "results": {
+  "concat": {
+   "acc": 0.388,
+   "f1": 0.09408253409048803,
+   "rougeL": 0.0,
+   "ttft": 0.021333568152040242,
+   "frac": 0.028116420417868868
+  }
+ }
+}

@@ -1,0 +1,3 @@
+O_base_cb_musique --model_path models/Llama-3.2-1B-Instruct --dataset cb_musique --methods oracle:0.05,oracle:0.15,oracle0:0.15,edge0:0.15 --chunk_bos 1
+O_base_cb_wikimqa --model_path models/Llama-3.2-1B-Instruct --dataset cb_wikimqa --methods oracle:0.05,oracle:0.15,oracle0:0.15,edge0:0.15 --chunk_bos 1
+O_base_musique500 --model_path models/Llama-3.2-1B-Instruct --dataset musique --sample 500 --methods oracle:0.05,oracle:0.15,oracle0:0.15,edge0:0.15 --chunk_bos 1

@@ -1,0 +1,42 @@
+{
+ "model_path": "models/Llama-3.2-1B-Instruct",
+ "dataset": "cb_wikimqa",
+ "methods": "oracle:0.05,oracle:0.15,oracle0:0.15,edge0:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "max_new_tokens": 200,
+ "out": "results/O_base_cb_wikimqa",
+ "n": 200,
+ "seconds": 4629.368246078491,
+ "results": {
+  "oracle:0.05": {
+   "acc": 0.32,
+   "f1": 0.10185836243988838,
+   "rougeL": 0.0,
+   "ttft": 0.17059287927113473,
+   "frac": 0.17177594078301625
+  },
+  "oracle:0.15": {
+   "acc": 0.31,
+   "f1": 0.10179311000261901,
+   "rougeL": 0.0,
+   "ttft": 0.25648341567255556,
+   "frac": 0.2589495761370533
+  },
+  "oracle0:0.15": {
+   "acc": 0.3,
+   "f1": 0.10035612965903493,
+   "rougeL": 0.0,
+   "ttft": 0.21915041542612015,
+   "frac": 0.153085229870918
+  },
+  "edge0:0.15": {
+   "acc": 0.3,
+   "f1": 0.10469033661262772,
+   "rougeL": 0.0,
+   "ttft": 0.20284717827104032,
+   "frac": 0.153085229870918
+  }
+ }
+}

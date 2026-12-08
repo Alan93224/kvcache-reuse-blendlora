@@ -1,0 +1,22 @@
+{
+ "model_path": "models/abl_n1000",
+ "dataset": "mhrag",
+ "methods": "concat",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/N_abl_n1000_mhrag",
+ "n": 500,
+ "seconds": 1878.2783777713776,
+ "results": {
+  "concat": {
+   "acc": 0.484,
+   "f1": 0.05010110576757777,
+   "rougeL": 0.0,
+   "ttft": 0.0194774926379323,
+   "frac": 0.027876186921410275
+  }
+ }
+}

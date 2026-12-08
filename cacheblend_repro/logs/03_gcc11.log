@@ -1,0 +1,78 @@
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (1.7 sec)
+
+Pinned packages:
+
+  - python=3.9
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.5 sec)
+
+Transaction
+
+  Prefix: /opt/cacheblend_repro/env
+
+  Updating specs:
+
+   - gcc_linux-64=11
+   - gxx_linux-64=11
+
+
+  Package                     Version  Build                 Channel           Size
+─────────────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────────────
+
+  + binutils_impl_linux-64       2.40  ha1999f0_7            conda-forge        6MB
+  + binutils_linux-64            2.40  hb3c18ed_4            conda-forge       29kB
+  + gcc_impl_linux-64          11.4.0  h00c12a0_13           conda-forge       56MB
+  + gcc_linux-64               11.4.0  ha077dfb_4            conda-forge       31kB
+  + gxx_impl_linux-64          11.4.0  h634f3ee_13           conda-forge       12MB
+  + gxx_linux-64               11.4.0  h35bfe5d_4            conda-forge       30kB
+  + kernel-headers_linux-64    6.12.0  he073ed8_6            conda-forge        2MB
+  + libgcc-devel_linux-64      11.4.0  h8f596e0_113          conda-forge        2MB
+  + libgcc-ng                  16.2.0  h69a702a_7            conda-forge       29kB
+  + libsanitizer               11.4.0  h5763a12_13           conda-forge        4MB
+  + libstdcxx-devel_linux-64   11.4.0  h8f596e0_113          conda-forge       12MB
+  + libstdcxx-ng               16.2.0  hdf11a46_7            conda-forge       29kB
+  + sysroot_linux-64             2.39  hc4b9eeb_6            conda-forge       42MB
+
+  Downgrade:
+─────────────────────────────────────────────────────────────────────────────────────
+
+  - ld_impl_linux-64           2.46.1  default_hbd61a6d_103  conda-forge     Cached
+  + ld_impl_linux-64             2.40  hf3520f5_7            conda-forge      708kB
+
+  Summary:
+
+  Install: 13 packages
+  Downgrade: 1 packages
+
+  Total download: 136MB
+
+─────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Unlinking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking ld_impl_linux-64-2.40-hf3520f5_7
+Linking libgcc-ng-16.2.0-h69a702a_7
+Linking libstdcxx-ng-16.2.0-hdf11a46_7
+Linking libsanitizer-11.4.0-h5763a12_13
+Linking kernel-headers_linux-64-6.12.0-he073ed8_6
+Linking libstdcxx-devel_linux-64-11.4.0-h8f596e0_113
+Linking libgcc-devel_linux-64-11.4.0-h8f596e0_113
+Linking sysroot_linux-64-2.39-hc4b9eeb_6
+Linking binutils_impl_linux-64-2.40-ha1999f0_7
+Linking gcc_impl_linux-64-11.4.0-h00c12a0_13
+Linking binutils_linux-64-2.40-hb3c18ed_4
+Linking gxx_impl_linux-64-11.4.0-h634f3ee_13
+Linking gcc_linux-64-11.4.0-ha077dfb_4
+Linking gxx_linux-64-11.4.0-h35bfe5d_4
+
+Transaction finished
+

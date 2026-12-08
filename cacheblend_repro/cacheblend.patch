@@ -1,0 +1,108 @@
+diff --git a/example/blend.py b/example/blend.py
+index 60dbdec..284f5fb 100644
+--- a/example/blend.py
++++ b/example/blend.py
+@@ -1,12 +1,14 @@
++import os
++MODEL_PATH = os.environ.get("MODEL_PATH", "/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2")
+ from vllm import LLM, SamplingParams
+ import torch
+ import json
+ from transformers import AutoTokenizer
+ 
+-llm = LLM(model="mistralai/Mistral-7B-Instruct-v0.2", gpu_memory_utilization=0.5,
++llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"),
+           #tokenizer=tokenizer,
+           )
+-tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")
++tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+ llm.set_tokenizer(tokenizer)
+ 
+ #TODO (Jiayi): fix last len
+diff --git a/example/blend_musique.py b/example/blend_musique.py
+index fb6f2fc..a1451c4 100644
+--- a/example/blend_musique.py
++++ b/example/blend_musique.py
+@@ -1,3 +1,5 @@
++import os
++MODEL_PATH = os.environ.get("MODEL_PATH", "/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2")
+ from vllm import LLM, SamplingParams
+ import torch
+ import json
+@@ -8,10 +10,10 @@ from pathlib import Path
+ 
+ eval_dataset = load_dataset("inputs/musique_s.json")
+ 
+-llm = LLM(model="mistralai/Mistral-7B-Instruct-v0.2", gpu_memory_utilization=0.5,
++llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"),
+           #tokenizer=tokenizer,
+           )
+-tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")
++tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+ llm.set_tokenizer(tokenizer)
+ 
+ prefix_prompt = "You will be asked a question after reading several passages. Please directly answer the question based on the given passages. Do NOT repeat the question. The answer should be within 5 words..\nPassages:\n"
+@@ -41,6 +43,8 @@ for ex in eval_dataset:
+     cache_fuse_metadata = llm.llm_engine.model_executor.driver_worker.model_runner.model.model.cache_fuse_metadata
+     cache_fuse_metadata['collect'] = False
+     cache_fuse_metadata['check'] = False
++    if os.environ.get("RECOMP"):
++        cache_fuse_metadata['recomp_ratio'] = float(os.environ["RECOMP"])
+ 
+     #s_start_full = [733, 4138, 28793] + tokenizer.encode(prefix_prompt)[1:]
+     s_start_full = [733, 16289, 28793] + tokenizer.encode(prefix_prompt)[1:]
+diff --git a/example/blend_samsum.py b/example/blend_samsum.py
+index f1d88b7..28eaadb 100644
+--- a/example/blend_samsum.py
++++ b/example/blend_samsum.py
+@@ -1,3 +1,5 @@
++import os
++MODEL_PATH = os.environ.get("MODEL_PATH", "/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2")
+ from vllm import LLM, SamplingParams
+ import torch
+ import json
+@@ -9,8 +11,8 @@ from itertools import chain
+ 
+ eval_dataset = load_dataset("inputs/samsum.json")
+ 
+-llm = LLM(model="mistralai/Mistral-7B-Instruct-v0.2", gpu_memory_utilization=0.5)
+-tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")
++llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"))
++tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+ llm.set_tokenizer(tokenizer)
+ 
+ prefix_prompt = "Summarize the dialogue into a few short sentences. The following are some examples.\n\n"
+diff --git a/example/blend_wikimqa.py b/example/blend_wikimqa.py
+index fe86cc1..18fe397 100644
+--- a/example/blend_wikimqa.py
++++ b/example/blend_wikimqa.py
+@@ -1,3 +1,5 @@
++import os
++MODEL_PATH = os.environ.get("MODEL_PATH", "/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2")
+ from vllm import LLM, SamplingParams
+ import torch
+ import json
+@@ -9,10 +11,10 @@ from itertools import chain
+ 
+ eval_dataset = load_dataset("inputs/wikimqa_s.json")
+ 
+-llm = LLM(model="mistralai/Mistral-7B-Instruct-v0.2", gpu_memory_utilization=0.5,
++llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"),
+           #tokenizer=tokenizer,
+           )
+-tokenizer = AutoTokenizer.from_pretrained("mistralai/Mistral-7B-Instruct-v0.2")
++tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+ llm.set_tokenizer(tokenizer)
+ 
+ prefix_prompt = "Answer the question based on the given passages. Only give me the answer and do not output any other words.\n\nThe following are given passages.\n"
+diff --git a/vllm_blend/requirements-cuda.txt b/vllm_blend/requirements-cuda.txt
+index 1bddae4..dff9baa 100644
+--- a/vllm_blend/requirements-cuda.txt
++++ b/vllm_blend/requirements-cuda.txt
+@@ -4,6 +4,5 @@
+ # Dependencies for NVIDIA GPUs
+ ray >= 2.9
+ nvidia-ml-py # for pynvml package
+-vllm-nccl-cu12>=2.18,<2.19  # for downloading nccl library
+ torch == 2.2.1
+ xformers == 0.0.25  # Requires PyTorch 2.2.1

@@ -1,0 +1,23 @@
+
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Downloading 'generation_config.json' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/3EVKVggOldJcKSsGjSdoUCN1AyQ=.75ae08310d6d23df373ee2644b497192b3cce6d8.incomplete'
+Downloading 'special_tokens_map.json' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.02ee80b6196926a5ad790a004d9efd6ab1ba6542.incomplete'
+Downloading 'model.safetensors' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/xGOKKLRSlIhH692hSVvI1-gpoa8=.1ff795ff6a07e6a68085d206fb84417da2f083f68391c2843cd2b8ac6df8538f.incomplete'
+Downloading '.gitattributes' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'config.json' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.3e3aaf51a035cb5092d9f6827a0dc074657ba88c.incomplete'
+Downloading 'tokenizer.json' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.5cc5f00a5b203e90a27a3bd60d1ec393b07971e8.incomplete'
+Downloading 'USE_POLICY.md' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/UcPfAI5B08awK9_TiALuc0iOThI=.ac3c5f21b9779e3da0677d6d3c587778fe3a331e.incomplete'
+Downloading 'tokenizer_config.json' to 'models/Llama-3.2-1B-Instruct/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.4ff488a165e900e5129cda7c20ab32d568d2a475.incomplete'
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/config.json
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/generation_config.json
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/special_tokens_map.json
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/.gitattributes
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/USE_POLICY.md
+Download complete. Moving file to models/Llama-3.2-1B-Instruct/tokenizer_config.json
+
+Fetching 10 files:  80%|████████  | 8/10 [00:00<00:00, 10.72it/s]Download complete. Moving file to models/Llama-3.2-1B-Instruct/tokenizer.json
+
+Fetching 10 files:  90%|█████████ | 9/10 [00:20<00:02,  2.22s/it]Download complete. Moving file to models/Llama-3.2-1B-Instruct/model.safetensors
+
+Fetching 10 files: 100%|██████████| 10/10 [03:04<00:00, 18.42s/it]
+Fetching 10 files: 100%|██████████| 10/10 [03:04<00:00, 18.42s/it]
+/opt/blendlora/models/Llama-3.2-1B-Instruct

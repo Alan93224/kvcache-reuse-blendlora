@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING 12-04 23:50:51 config.py:1015] Casting torch.bfloat16 to torch.float16.
+INFO 12-04 23:50:51 llm_engine.py:98] Initializing an LLM engine (v0.4.1) with config: model='/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2', speculative_config=None, tokenizer='/root/cacheblend_repro/models/Mistral-7B-Instruct-v0.2', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='outlines'), seed=0)
+INFO 12-04 23:50:51 utils.py:608] Found nccl from library /lib/x86_64-linux-gnu/libnccl.so.2
+INFO 12-04 23:50:53 selector.py:65] Cannot use FlashAttention backend for Volta and Turing GPUs.
+INFO 12-04 23:50:53 selector.py:33] Using XFormers backend.
+INFO 12-04 23:52:06 model_runner.py:190] Loading model weights took 13.4966 GB
+INFO 12-04 23:52:12 gpu_executor.py:119] # GPU blocks: 0, # CPU blocks: 2048
+Traceback (most recent call last):
+  File "/root/cacheblend_repro/CacheBlend/example/blend.py", line 8, in <module>
+    llm = LLM(model=MODEL_PATH, gpu_memory_utilization=float(os.environ.get("GPU_UTIL", "0.5")), dtype=os.environ.get("DTYPE", "auto"),
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/entrypoints/llm.py", line 118, in __init__
+    self.llm_engine = LLMEngine.from_engine_args(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 277, in from_engine_args
+    engine = cls(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 160, in __init__
+    self._initialize_kv_caches()
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/engine/llm_engine.py", line 247, in _initialize_kv_caches
+    self.model_executor.initialize_cache(num_gpu_blocks, num_cpu_blocks)
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/executor/gpu_executor.py", line 122, in initialize_cache
+    self.driver_worker.initialize_cache(num_gpu_blocks, num_cpu_blocks)
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/worker/worker.py", line 180, in initialize_cache
+    raise_if_cache_size_invalid(num_gpu_blocks,
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/worker/worker.py", line 344, in raise_if_cache_size_invalid
+    raise ValueError("No available memory for the cache blocks. "
+ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine.

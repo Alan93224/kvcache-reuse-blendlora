@@ -1,0 +1,29 @@
+{
+ "model_path": "models/Llama1B-qlora-iirc",
+ "dataset": "iirc",
+ "methods": "concat,blend:0.15",
+ "chunk_bos": 1,
+ "sample": 0,
+ "limit": 0,
+ "pos": 0,
+ "max_new_tokens": 200,
+ "out": "results/I_qlora_iirc",
+ "n": 500,
+ "seconds": 2694.50643491745,
+ "results": {
+  "concat": {
+   "acc": 0.392,
+   "f1": 0.091882284426323,
+   "rougeL": 0.0,
+   "ttft": 0.020046659141778948,
+   "frac": 0.028116420417868868
+  },
+  "blend:0.15": {
+   "acc": 0.376,
+   "f1": 0.07965250215679363,
+   "rougeL": 0.0,
+   "ttft": 0.023075370110571383,
+   "frac": 0.27656832442978757
+  }
+ }
+}

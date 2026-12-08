@@ -1,0 +1,12 @@
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/model_executor/models/llama.py", line 294, in __init__
+    self.layers = nn.ModuleList([
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/model_executor/models/llama.py", line 295, in <listcomp>
+    LlamaDecoderLayer(config, linear_method)
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/model_executor/models/llama.py", line 209, in __init__
+    self.self_attn = LlamaAttention(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/model_executor/models/llama.py", line 143, in __init__
+    self.rotary_emb = get_rope(
+  File "/root/cacheblend_repro/CacheBlend/vllm_blend/vllm/model_executor/layers/rotary_embedding.py", line 387, in get_rope
+    raise ValueError(f"Unknown RoPE scaling type {scaling_type}")
+ValueError: Unknown RoPE scaling type llama3
+FAILED: ValueError Unknown RoPE scaling type llama3

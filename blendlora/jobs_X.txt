@@ -1,0 +1,4 @@
+X_smoke --dataset musique --limit 3 --methods full,blend:1.0,blend:0.16 --out results/X_smoke
+X_musique --dataset musique --methods full,blend:0.16,blend:0.05 --out results/X_musique
+X_wikimqa --dataset wikimqa --methods full,blend:0.18 --out results/X_wikimqa
+X_samsum --dataset samsum --methods full,blend:0.18 --out results/X_samsum
